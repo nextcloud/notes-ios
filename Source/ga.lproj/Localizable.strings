@@ -145,10 +145,10 @@
 "Please check network connection and login." = "Seiceáil le do thoil nasc líonra agus logáil isteach.";
 
 /* Notes modified in the previous thirty days */
-"Previous 30 Days" = "Previous 30 Days";
+"Previous 30 Days" = "Na 30 Lá Roimhe Seo";
 
 /* Notes modified in the previous seven days */
-"Previous 7 Days" = "Previous 7 Days";
+"Previous 7 Days" = "An 7 Lá Roimhe Seo";
 
 /* A button title */
 "Reconnect" = "Athcheangail";
