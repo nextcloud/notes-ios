@@ -232,14 +232,7 @@ class EditorViewController: UIViewController {
         let velocity = gestureRecognizer.velocity(in: view)
         guard translation.x > view.bounds.width * 0.15, velocity.x > 0 else { return }
 
-        if let navigationController = navigationController,
-           navigationController.viewControllers.first !== self {
-            navigationController.popViewController(animated: true)
-        } else if navigationController?.presentingViewController != nil {
-            dismiss(animated: true)
-        } else {
-            splitViewController?.show(.primary)
-        }
+        dismiss(animated: true)
     }
     
     // MARK: - Navigation
