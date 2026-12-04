@@ -35,7 +35,8 @@ enum NotesPresenter {
 
         editor.note = note
         editor.isNewNote = isNewNote
-        presenter.presentWithSlide(navigationController)
+        navigationController.modalPresentationStyle = .fullScreen
+        presenter.present(navigationController, animated: true)
         return true
     }
 
@@ -104,7 +105,8 @@ enum NotesPresenter {
         }
 
         let navigationController = UINavigationController(rootViewController: viewer)
-        presenter.presentWithSlide(navigationController)
+        navigationController.modalPresentationStyle = .fullScreen
+        presenter.present(navigationController, animated: true)
 
         return true
     }

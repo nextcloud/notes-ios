@@ -13,12 +13,6 @@ class NCViewerNextcloudText: UIViewController, WKNavigationDelegate, WKScriptMes
     var bottomConstraint: NSLayoutConstraint?
     var fileName: String?
     let hud = JGProgressHUD()
-    private lazy var backSwipeGestureRecognizer: UIScreenEdgePanGestureRecognizer = {
-        let gestureRecognizer = UIScreenEdgePanGestureRecognizer(target: self, action: #selector(handleBackSwipe(_:)))
-        gestureRecognizer.edges = .left
-        gestureRecognizer.cancelsTouchesInView = false
-        return gestureRecognizer
-    }()
 
     var loadLink: (() async throws -> URL)?
 
@@ -36,7 +30,6 @@ class NCViewerNextcloudText: UIViewController, WKNavigationDelegate, WKScriptMes
 
     override func viewDidLoad() {
         super.viewDidLoad()
-        view.addGestureRecognizer(backSwipeGestureRecognizer)
 
         // navigationController?.setNavigationBarHidden(true, animated: true)
         navigationItem.title = fileName
@@ -141,17 +134,8 @@ class NCViewerNextcloudText: UIViewController, WKNavigationDelegate, WKScriptMes
 
         // The content controller retains its handler, so release it to break the cycle.
         webView.configuration.userContentController.removeScriptMessageHandler(forName: "DirectEditingMobileInterface")
-        dismiss(animated: true, completion: completion)
-    }
-
-    @objc private func handleBackSwipe(_ gestureRecognizer: UIScreenEdgePanGestureRecognizer) {
-        guard gestureRecognizer.state == .ended else { return }
-
-        let translation = gestureRecognizer.translation(in: view)
-        let velocity = gestureRecognizer.velocity(in: view)
-        guard translation.x > view.bounds.width * 0.15, velocity.x > 0 else { return }
-
-        close()
+        self.dismiss(animated: true, completion: completion)
+        // navigationController?.popViewController(animated: true)
     }
 
     private func close() {
