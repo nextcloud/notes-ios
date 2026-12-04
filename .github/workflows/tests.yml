@@ -192,6 +192,17 @@ jobs:
           echo "Using simulator $UDID"
           echo "udid=$UDID" >> "$GITHUB_OUTPUT"
 
+      # The first Notes request per user is slow on a cold server and would hit the tests' request timeouts.
+      - name: Warm up Nextcloud
+        run: |
+          curl --silent --fail --max-time 120 --retry 3 --retry-all-errors http://localhost:8080/status.php > /dev/null
+
+          for user in nonotes manynotes; do
+            curl --silent --fail --max-time 120 --retry 3 --retry-all-errors \
+              -u "$user:password" -H "OCS-APIRequest: true" \
+              http://localhost:8080/index.php/apps/notes/api/v1/notes > /dev/null
+          done
+
       # No -retry-tests-on-failure: retries would hide flaky behavior instead of surfacing it.
       - name: Run integration tests
         run: |
