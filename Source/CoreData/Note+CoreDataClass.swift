@@ -226,6 +226,9 @@ public class Note: NSManagedObject {
     private static func insert(_ note: NoteProtocol) -> Note {
         let newRecord = NSEntityDescription.insertNewObject(forEntityName: Note.entityName, into: NotesData.mainThreadContext) as! Note
 
+        // The notes list keeps object IDs from the save's change callback, where a temporary ID would already be stale.
+        try? NotesData.mainThreadContext.obtainPermanentIDs(for: [newRecord])
+
         if note.id > 0 {
             newRecord.id = note.id
             newRecord.addNeeded = false
