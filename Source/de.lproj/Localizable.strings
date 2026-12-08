@@ -18,7 +18,7 @@
 
 /* A menu action
    A menu option for cancelling */
-"Cancel" = "Abbruch";
+"Cancel" = "Abbrechen";
 
 /* Header title, categories */
 "CATEGORIES" = "KATEGORIEN";
@@ -259,7 +259,7 @@
 
 "Notes" = "Notizen";
 
-"Cancel" = "Abbruch";
+"Cancel" = "Abbrechen";
 "Scan QR Code" = "QR-Code scannen";
 "Close" = "Schließen";
 "Server Address" = "Serveradresse";
