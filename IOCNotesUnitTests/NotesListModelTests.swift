@@ -36,4 +36,17 @@ struct NotesListModelTests {
 
         #expect(model.sections.map(\.title) == ["Previous 7 Days"])
     }
+
+    @Test("Notes inserted by a sync can be opened from the list")
+    func syncedNotesResolveFromTheirRows() throws {
+        let model = NotesListModel()
+        model.setGroupByCategory(false)
+
+        Note.merge(remote: [NoteStruct(dictionary: ["id": Int64(7), "title": "Synced", "content": "Body", "modified": 1_700_000_000.0])])
+
+        let row = try #require(model.sections.first?.rows.first)
+
+        #expect(!row.noteID.isTemporaryID)
+        #expect(model.note(for: row.noteID)?.title == "Synced")
+    }
 }

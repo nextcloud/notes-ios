@@ -269,19 +269,19 @@
 "Shared Accounts" = "Shared Accounts";
 
 // SettingsView
-"Account" = "Account";
-"Log Out" = "Log Out";
+"Account" = "Compte";
+"Log Out" = "Tanca la sessió";
 "Synchronization" = "Synchronization";
 "Synchronize on Start" = "Synchronize on Start";
-"Offline Mode" = "Offline Mode";
+"Offline Mode" = "Mode fora de línia";
 "Server Settings" = "Server Settings";
 "Notes Path" = "Notes Path";
 "Internal Editor" = "Internal Editor";
-"File Extension" = "File Extension";
+"File Extension" = "Extensió de fitxer";
 "About This App" = "About This App";
-"Client Version" = "Client Version";
-"Server Version" = "Server Version";
-"Privacy and Legal Policy" = "Privacy and Legal Policy";
+"Client Version" = "Versió del client";
+"Server Version" = "Versió del servidor";
+"Privacy and Legal Policy" = "Privadesa i avís legal";
 "Show Source Code on GitHub" = "Show Source Code on GitHub";
 "Logout" = "Logout";
 "Are you sure you want to log out?" = "Are you sure you want to log out?";

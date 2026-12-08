@@ -18,7 +18,7 @@
 
 /* A menu action
    A menu option for cancelling */
-"Cancel" = "Abbruch";
+"Cancel" = "Abbrechen";
 
 /* Header title, categories */
 "CATEGORIES" = "KATEGORIEN";
@@ -259,7 +259,7 @@
 
 "Notes" = "Notizen";
 
-"Cancel" = "Abbruch";
+"Cancel" = "Abbrechen";
 "Scan QR Code" = "QR-Code scannen";
 "Close" = "Schließen";
 "Server Address" = "Serveradresse";
@@ -284,7 +284,7 @@
 "Privacy and Legal Policy" = "Datenschutzerklärung und Geschäftsbedingungen";
 "Show Source Code on GitHub" = "Quellcode auf GitHub anzeigen";
 "Logout" = "Abmelden";
-"Are you sure you want to log out?" = "Möchten Sie sich wirklich abmelden?";
+"Are you sure you want to log out?" = "Möchten Sie sich abmelden?";
 "Enter a name for the folder where notes should be saved on the server" = "Geben Sie einen Namen für den Ordner ein, in dem Notizen auf dem Server gespeichert werden sollen";
 "Settings" = "Einstellungen";
 
@@ -292,10 +292,10 @@
 "Welcome to %@" = "Wilkommen zu %@";
 
 /* Onboarding feature title. */
-"Your Data, Your Control" = "Deine Daten, deine Kontrolle";
+"Your Data, Your Control" = "Ihre Daten, Ihre Kontrolle";
 
 /* Onboarding feature description. */
-"Keep your data secure and under your control." = "Halte deine Daten sicher und unter deiner Kontrolle";
+"Keep your data secure and under your control." = "Halten Sie Ihre Daten sicher und unter Ihrer Kontrolle.";
 
 /* Onboarding feature title. */
 "Secure Collaboration" = "Sichere Zusammenarbeit";
