@@ -54,7 +54,7 @@ final class FakeNotesServer: Sendable {
 
     enum Scripted: Sendable {
         /// The status with the Notes app's JSON error body.
-        case status(Int)
+        case status(Int, delay: Duration? = nil)
         case json(Int, String, headers: [String: String] = [:])
         /// The status with an HTML body, as the server core answers when the Notes app is not reached.
         case html(Int)
@@ -244,8 +244,8 @@ final class FakeNotesServer: Sendable {
             switch state.scripts[index].reply {
                 case let .delay(duration):
                     delay = duration
-                case let .status(code):
-                    return Reply(outcome: .response(Self.response(url, code), Data(#"{"errorType":"Exception"}"#.utf8)), delay: nil)
+                case let .status(code, delay):
+                    return Reply(outcome: .response(Self.response(url, code), Data(#"{"errorType":"Exception"}"#.utf8)), delay: delay)
                 case let .json(code, json, headers):
                     return Reply(outcome: .response(Self.response(url, code, headers: headers), Data(json.utf8)), delay: nil)
                 case let .html(code):

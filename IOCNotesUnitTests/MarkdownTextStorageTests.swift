@@ -390,13 +390,8 @@ struct MarkdownTextStorageTests {
     func unorderedListFormatting(text: String) {
         let result = applyText(text)
         
-        // Check that list items have the proper attribute
-        let attributes = result.attributes(at: 0, effectiveRange: nil)
-        let hasListAttribute = attributes[.listItemUnordered] as? Bool
-        
-        // Note: The current implementation adds list attributes to content, not the whole line
-        // This test verifies the structure exists even if the exact attribute placement varies
-        #expect(result != nil, "List should be processed: \(text)")
+        let bullet = (text as NSString).rangeOfCharacter(from: CharacterSet(charactersIn: "-*+"))
+        #expect(result.attribute(.listItemUnordered, at: bullet.location, effectiveRange: nil) as? Bool == true)
     }
     
     @Test("Ordered list formatting", arguments: [
@@ -408,8 +403,8 @@ struct MarkdownTextStorageTests {
     func orderedListFormatting(text: String) {
         let result = applyText(text)
         
-        // Check that list formatting is applied
-        #expect(result != nil, "Ordered list should be processed: \(text)")
+        let bulletStart = (text as NSString).rangeOfCharacter(from: .decimalDigits).location
+        #expect(result.attribute(.listItemOrdered, at: bulletStart, effectiveRange: nil) as? Bool == true)
     }
     
     // MARK: - Checkbox Tests
@@ -422,9 +417,8 @@ struct MarkdownTextStorageTests {
         let uncheckedResult = applyText(uncheckedText)
         let checkedResult = applyText(checkedText)
         
-        // Both should be processed
-        #expect(uncheckedResult != nil, "Unchecked checkbox should be processed")
-        #expect(checkedResult != nil, "Checked checkbox should be processed")
+        #expect(uncheckedResult.string == uncheckedText)
+        #expect(checkedResult.string == checkedText)
         
         // Checked task text should have strikethrough and gray color
         if checkedText.count > 6 { // Beyond "- [x] "
@@ -534,9 +528,7 @@ struct MarkdownTextStorageTests {
     func malformedMarkdown(text: String) {
         let result = applyText(text)
         
-        // Should not crash and should return something
-        #expect(result != nil, "Malformed markdown should not crash: \(text)")
-        #expect(result.length == text.count, "Length should be preserved: \(text)")
+        #expect(result.string == text, "Malformed Markdown should preserve the original text: \(text)")
     }
     
     @Test("Very long document performance")
@@ -555,7 +547,7 @@ struct MarkdownTextStorageTests {
         
         let processingTime = endTime.timeIntervalSince(startTime)
         
-        #expect(result != nil, "Long document should be processed")
+        #expect(result.string == longText, "Processing should preserve the long document")
         #expect(processingTime < 5.0, "Processing should complete in reasonable time")
     }
 }
