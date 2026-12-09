@@ -134,7 +134,8 @@ jobs:
           extensions: apcu, bz2, ctype, curl, dom, fileinfo, gd, iconv, intl, json, libxml, mbstring, openssl, pcntl, posix, session, simplexml, xmlreader, xmlwriter, zip, zlib, pdo_sqlite, sqlite3
           coverage: none
           ini-file: development
-          ini-values: apc.enable_cli=on, disable_functions=
+          # `php -S` is the CLI SAPI, where OPcache is off by default: every request would recompile Nextcloud.
+          ini-values: apc.enable_cli=on, opcache.enable_cli=on, disable_functions=
 
       - name: Check out Nextcloud server
         uses: actions/checkout@v7
@@ -191,6 +192,21 @@ jobs:
           fi
           echo "Using simulator $UDID"
           echo "udid=$UDID" >> "$GITHUB_OUTPUT"
+
+      # Booting during the test run starves the server just as the first live tests probe it.
+      - name: Boot the simulator
+        run: xcrun simctl bootstatus "${{ steps.sim.outputs.udid }}" -b
+
+      # The first Notes request per user is slow on a cold server and would hit the tests' request timeouts.
+      - name: Warm up Nextcloud
+        run: |
+          curl --silent --fail --max-time 120 --retry 3 --retry-all-errors http://localhost:8080/status.php > /dev/null
+
+          for user in nonotes manynotes; do
+            curl --silent --fail --max-time 120 --retry 3 --retry-all-errors \
+              -u "$user:password" -H "OCS-APIRequest: true" \
+              http://localhost:8080/index.php/apps/notes/api/v1/notes > /dev/null
+          done
 
       # No -retry-tests-on-failure: retries would hide flaky behavior instead of surfacing it.
       - name: Run integration tests

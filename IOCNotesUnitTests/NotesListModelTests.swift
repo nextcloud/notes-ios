@@ -2,6 +2,7 @@
 // SPDX-FileCopyrightText: 2026 Milen Pivchev
 // SPDX-License-Identifier: GPL-3.0-or-later
 
+import CoreData
 import Foundation
 import Testing
 import UIKit
