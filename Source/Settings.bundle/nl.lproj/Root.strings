@@ -7,14 +7,14 @@
 */
 "About" = "Over";
 
-"Acknowledgements" = "Erkenningen";
+"Acknowledgements" = "Colofon";
 
 "Advanced Settings" = "Geavanceerde instellingen";
 
-"Caution: Turning the switch on will remove all notes locally. Unsynced changes will be lost. Use only if you are experiencing problems." = "Let op: Hiermee worden alle notities lokaal verwijderd. Niet-gesynchroniseerde wijzigingen gaan verloren. Gebruik dit alleen om problemen te verhelpen.";
+"Caution: Turning the switch on will remove all notes locally. Unsynced changes will be lost. Use only if you are experiencing problems." = "Let op: hiermee worden alle notities lokaal verwijderd. Niet-gesynchroniseerde wijzigingen gaan verloren. Gebruik dit alleen om problemen te verhelpen.";
 
-"Reset local notes database" = "Lokale notities-database herstellen";
+"Reset local notes database" = "Lokale notitiedatabase opnieuw instellen";
 
-"Third-party licenses" = "Externe licenties";
+"Third-party licenses" = "Licenties van derden";
 
 "Version" = "Versie";

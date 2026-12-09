@@ -1,5 +1,5 @@
 /* Crash report email body placeholder */
-"<Please provide as much details as possible about what you were doing when the crash occurred.>" = "<Geef alstublieft zoveel mogelijk details over wat je deed toen het probleem optrad.>";
+"<Please provide as much details as possible about what you were doing when the crash occurred.>" = "<Geef zoveel mogelijk details over wat je deed toen de crash optrad.>";
 
 /* Support email body placeholder */
 "<Please state your question or problem here>" = "Vermeld hier je vraag of probleem";
@@ -8,7 +8,7 @@
 "A server installation could not be found. Check the server address." = "Geen serverinstallatie aangetroffen. Controleer het serveradres.";
 
 /* Acknowledgements */
-"Acknowledgements" = "Erkenningen";
+"Acknowledgements" = "Colofon";
 
 /* Title of alert for adding a category */
 "Add Category" = "Categorie toevoegen";
@@ -30,7 +30,7 @@
 "Category…" = "Categorie…";
 
 /* Action to change category of a note */
-"Change Category…" = "Categorie wijzigen...";
+"Change Category…" = "Categorie wijzigen…";
 
 /* An error message */
 "Check username and password." = "Gebruikersnaam en wachtwoord controleren.";
@@ -48,7 +48,7 @@
 "Connect" = "Verbinding maken";
 
 /* Status information, connected */
-"Connected to Notes on the server" = "Verbonden met Notes op de server";
+"Connected to Notes on the server" = "Verbonden met Notities op de server";
 
 /* An error message title */
 "Connection failure" = "Verbindingsfout";
@@ -60,7 +60,7 @@
 "Delete" = "Verwijderen";
 
 /* A menu action */
-"Delete Note" = "Verwijder notitie";
+"Delete Note" = "Notitie verwijderen";
 
 /* Prompt on alert for adding a category */
 "Enter a name for the new category" = "Voer een naam in voor de nieuwe categorie";
@@ -78,7 +78,7 @@
 "Error Syncing Notes" = "Fout bij synchroniseren van notities";
 
 /* The title of an error message */
-"Error Updating Note" = "Fout bij bijwerken van notitie ";
+"Error Updating Note" = "Fout bij bijwerken van notitie";
 
 /* The title of an error message */
 "Error Updating Notes" = "Fout bij bijwerken van notities";
@@ -108,7 +108,7 @@
 "No thanks" = "Nee bedankt";
 
 /* Status information, not connected */
-"Not connected to Notes on a server" = "Niet verbonden met Notes op een server";
+"Not connected to Notes on a server" = "Niet verbonden met Notities op een server";
 
 /* A status label indicating that the user is not logged in */
 "Not Logged In" = "Niet ingelogd";
@@ -123,10 +123,10 @@
 "Note Title" = "Titel van de notitie";
 
 /* An error message */
-"Notes could not be found on your server. Make sure it is installed and enabled" = "Geen Notes op je server gevonden. Zorg ervoor dat het is geïnstalleerd en ingeschakeld";
+"Notes could not be found on your server. Make sure it is installed and enabled" = "De app Notities is niet gevonden op je server. Zorg dat deze is geïnstalleerd en ingeschakeld";
 
 /* An error message title */
-"Notes not found" = "Notes niet gevonden";
+"Notes not found" = "Notities niet gevonden";
 
 /* Shown when pull-to-refresh is used in offline mode */
 "Offline Mode is on. Turn it off in Settings to sync." = "Offlinemodus staat aan. Schakel deze uit in Instellingen om te synchroniseren.";
@@ -164,7 +164,7 @@
 "Rename…" = "Hernoemen…";
 
 /* A menu option for sharing in rich text format */
-"Rich Text" = "Rich tekst";
+"Rich Text" = "Opgemaakte tekst";
 
 /* Alert title for selecting server brand */
 "Server" = "Server";
@@ -197,7 +197,7 @@
 "Today" = "Vandaag";
 
 /* Alert message for selecting server brand */
-"Unable to automatically detect type of server.\nPlease select:" = "Kan type server niet automatisch detecteren. \nSelecteer alsjeblieft:";
+"Unable to automatically detect type of server.\nPlease select:" = "Kan het type server niet automatisch detecteren.\nSelecteer:";
 
 /* A message title
    The title of an error message */
@@ -207,7 +207,7 @@
 "Unauthorized" = "Ongeautoriseerd";
 
 /* Text displayed for notes not assigned to a category */
-"Uncategorized" = "Niet gecategoriseerd ";
+"Uncategorized" = "Zonder categorie";
 
 /* Message with Notes version, product name and version */
 "Using Notes %1$@ on %2$@ %3$@." = "Je gebruikt Notities %1$@ op %2$@ %3$@.";
@@ -257,7 +257,7 @@
 // NEXTCLOUD
 "Select the account to add"   = "Selecteer het account om toe te voegen";
 
-"Notes" = "Notes";
+"Notes" = "Notities";
 
 "Cancel" = "Annuleren";
 "Scan QR Code" = "QR-code scannen";
@@ -281,7 +281,7 @@
 "About This App" = "Over deze app";
 "Client Version" = "Clientversie";
 "Server Version" = "Serverversie";
-"Privacy and Legal Policy" = "Privacy- en Juridisch Beleid";
+"Privacy and Legal Policy" = "Privacy- en juridisch beleid";
 "Show Source Code on GitHub" = "Broncode bekijken op GitHub";
 "Logout" = "Uitloggen";
 "Are you sure you want to log out?" = "Weet je zeker dat je wilt uitloggen?";
