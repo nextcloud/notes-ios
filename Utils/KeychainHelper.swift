@@ -11,29 +11,9 @@ struct KeychainHelper {
     /// A computed property to automatically derive the account identifier for the currently only possible account from ``server`` and ``username``.
     ///
     static var account: String? {
-        guard let parsedComponents = URLComponents(string: server) else {
-            return nil
-        }
-
-        guard let scheme = parsedComponents.scheme else {
-            return nil
-        }
-
-        guard let host = parsedComponents.host else {
-            return nil
-        }
-
-        var assembledComponents = URLComponents()
-        assembledComponents.scheme = scheme
-        assembledComponents.host = host
-
-        if let port = parsedComponents.port {
-            assembledComponents.port = port
-        }
-
-        guard let baseURL = assembledComponents.url?.absoluteString else {
-            return nil
-        }
+        guard let components = canonicalServerComponents(from: server),
+              components.scheme != nil, components.host != nil,
+              let baseURL = components.url?.absoluteString else { return nil }
 
         return "\(username) \(baseURL)"
     }

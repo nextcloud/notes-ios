@@ -61,7 +61,7 @@ class HeaderTextView: UITextView {
         self.setUpDateLabel()
         self.backgroundColor = UIColor.systemBackground
         self.tintColor = UIColor.systemBlue
-        self.traitCollectionDidChange(nil)
+        self.observeLayoutTraits()
     }
 
     required init?(coder aDecoder: NSCoder) {
@@ -90,7 +90,7 @@ class HeaderTextView: UITextView {
 
         self.backgroundColor = UIColor.systemBackground
         self.tintColor = UIColor.systemBlue
-        self.traitCollectionDidChange(nil)
+        self.observeLayoutTraits()
     }
     
     private func setUpDateLabel() {
@@ -133,8 +133,14 @@ class HeaderTextView: UITextView {
         }
     }
 
-    override func traitCollectionDidChange(_ previousTraitCollection: UITraitCollection?) {
-        super.traitCollectionDidChange(previousTraitCollection)
+    private func observeLayoutTraits() {
+        registerForTraitChanges([UITraitHorizontalSizeClass.self, UITraitUserInterfaceIdiom.self]) { (view: HeaderTextView, _) in
+            view.updateInsetsForLayoutTraits()
+        }
+        updateInsetsForLayoutTraits()
+    }
+
+    private func updateInsetsForLayoutTraits() {
         if (self.traitCollection.horizontalSizeClass == .regular) {
             if (self.traitCollection.userInterfaceIdiom == .pad) {
                 if (UIScreen.main.bounds.size.width > UIScreen.main.bounds.size.height) {

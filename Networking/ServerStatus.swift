@@ -71,13 +71,14 @@ class ServerStatus: NSObject {
         let certificateSavedPath = directoryCertificate.appendingPathComponent(host).appendingPathExtension("der")
         var isTrusted: Bool
 
-        if let serverTrust: SecTrust = protectionSpace.serverTrust, let certificate = SecTrustGetCertificateAtIndex(serverTrust, 0)  {
+        if let serverTrust = protectionSpace.serverTrust,
+           let certificate = (SecTrustCopyCertificateChain(serverTrust) as? [SecCertificate])?.first {
             // extract certificate txt
             saveX509Certificate(certificate, host: host, directoryCertificate: directoryCertificate.path)
 
-            var secresult = SecTrustResultType.invalid
-            let status = SecTrustEvaluate(serverTrust, &secresult)
             let isServerTrusted = SecTrustEvaluateWithError(serverTrust, nil)
+            var trustResult = SecTrustResultType.invalid
+            let status = SecTrustGetTrustResult(serverTrust, &trustResult)
 
             let certificateCopyData = SecCertificateCopyData(certificate)
             let data = CFDataGetBytePtr(certificateCopyData);
@@ -88,7 +89,8 @@ class ServerStatus: NSObject {
 
             if isServerTrusted {
                 isTrusted = true
-            } else if status == errSecSuccess, let certificateDataSaved = NSData(contentsOf: certificateSavedPath), certificateData.isEqual(to: certificateDataSaved as Data) {
+            } else if status == errSecSuccess, trustResult != .invalid,
+                      let certificateDataSaved = NSData(contentsOf: certificateSavedPath), certificateData.isEqual(to: certificateDataSaved as Data) {
                 isTrusted = true
             } else {
                 isTrusted = false
