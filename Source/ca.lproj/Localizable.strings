@@ -14,7 +14,7 @@
 "Add Category" = "Add category";
 
 /* Item to show all notes */
-"All" = "All";
+"All" = "Totes";
 
 /* A menu action
    A menu option for cancelling */
@@ -87,7 +87,7 @@
 "Failed to connect to a server. Check your settings." = "Failed to connect to a server. Check your settings.";
 
 /* Item to show favorite notes */
-"Favorites" = "Favorites";
+"Favorites" = "Preferits";
 
 /* A menu option for plain sharing in html format */
 "HTML" = "HTML";
