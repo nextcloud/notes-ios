@@ -117,7 +117,7 @@
 "Not logged in" = "لم يتم تسجيل الدخول";
 
 /* Title of the hint shown when pull-to-refresh cannot sync */
-"Not Synchronized" = "Not Synchronized";
+"Not Synchronized" = "غير متزامن";
 
 /* Title of alert to change title */
 "Note Title" = "عنوان الملاحظة";
@@ -145,10 +145,10 @@
 "Please check network connection and login." = "رجاءً، تأكد من الاتصال بالشبكة و سجّل دخولك.";
 
 /* Notes modified in the previous thirty days */
-"Previous 30 Days" = "Previous 30 Days";
+"Previous 30 Days" = "آخر 30 يومًا";
 
 /* Notes modified in the previous seven days */
-"Previous 7 Days" = "Previous 7 Days";
+"Previous 7 Days" = "آخر 7 أيام";
 
 /* A button title */
 "Reconnect" = "إعادة الاتصال";
@@ -185,7 +185,7 @@
 "The note does not exist" = "الملاحظة غير موجودة";
 
 /* Shown when pull-to-refresh is used without a connection to the server */
-"The server is not reachable." = "The server is not reachable.";
+"The server is not reachable." = "لا يمكن الوصول إلى الخادم.";
 
 /* An error message */
 "This note is read-only and cannot be deleted." = "This note is read-only and cannot be deleted.";
@@ -260,57 +260,57 @@
 "Notes" = "الملاحظات";
 
 "Cancel" = "إلغاء";
-"Scan QR Code" = "Scan QR Code";
+"Scan QR Code" = "مسح رمز QR";
 "Close" = "غلق";
-"Server Address" = "Server Address";
+"Server Address" = "عنوان الخادم";
 "The address of your Nextcloud web interface when you open it in your browser." = "The address of your Nextcloud web interface when you open it in your browser.";
 "The entered server address is invalid." = "The entered server address is invalid.";
 "Accounts from our other apps were found on this device. Would you like to add one of these?" = "Accounts from our other apps were found on this device. Would you like to add one of these?";
-"Shared Accounts" = "Shared Accounts";
+"Shared Accounts" = "الحسابات المشتركة";
 
 // SettingsView
-"Account" = "Account";
-"Log Out" = "Log Out";
+"Account" = "الحساب";
+"Log Out" = "تسجيل الخروج";
 "Synchronization" = "مزامنة";
-"Synchronize on Start" = "Synchronize on Start";
+"Synchronize on Start" = "المزامنة عند البدء";
 "Offline Mode" = "وضعية عدم التوصيل";
-"Server Settings" = "Server Settings";
-"Notes Path" = "Notes Path";
-"Internal Editor" = "Internal Editor";
+"Server Settings" = "إعدادات الخادم";
+"Notes Path" = "مسار الملاحظات";
+"Internal Editor" = "المحرر الداخلي";
 "File Extension" = "إمتداد الملف";
-"About This App" = "About This App";
-"Client Version" = "Client Version";
-"Server Version" = "Server Version";
+"About This App" = "حول هذا التطبيق";
+"Client Version" = "إصدار العميل";
+"Server Version" = "إصدار الخادم";
 "Privacy and Legal Policy" = "الخصوصية والسياسة القانونية";
-"Show Source Code on GitHub" = "Show Source Code on GitHub";
-"Logout" = "Logout";
+"Show Source Code on GitHub" = "عرض الشيفرة المصدرية على GitHub";
+"Logout" = "تسجيل الخروج";
 "Are you sure you want to log out?" = "Are you sure you want to log out?";
 "Enter a name for the folder where notes should be saved on the server" = "أدخِل اسماً للمجلد الذي تحفظ فيه الملاحظات على الخادوم";
 "Settings" = "الإعدادات";
 
 /* Onboarding title. The placeholder is the app name. */
-"Welcome to %@" = "Welcome to %@";
+"Welcome to %@" = "مرحبًا بك في %@";
 
 /* Onboarding feature title. */
-"Your Data, Your Control" = "Your Data, Your Control";
+"Your Data, Your Control" = "بياناتك تحت سيطرتك";
 
 /* Onboarding feature description. */
 "Keep your data secure and under your control." = "Keep your data secure and under your control.";
 
 /* Onboarding feature title. */
-"Secure Collaboration" = "Secure Collaboration";
+"Secure Collaboration" = "تعاون آمن";
 
 /* Onboarding feature description. */
 "Work together and exchange files securely." = "Work together and exchange files securely.";
 
 /* Onboarding feature title. */
-"Always in Sync" = "Always in Sync";
+"Always in Sync" = "متزامن دائمًا";
 
 /* Onboarding feature description. */
 "Your notes stay up to date across all your devices." = "Your notes stay up to date across all your devices.";
 
 /* Onboarding feature title. */
-"Works Offline" = "Works Offline";
+"Works Offline" = "يعمل دون اتصال";
 
 /* Onboarding feature description. */
 "Keep writing even without a connection." = "Keep writing even without a connection.";
@@ -328,4 +328,4 @@
 "Cannot open file for direct editing: %@" = "Cannot open file for direct editing: %@";
 
 /* Action offered when the collaborative editor fails to load */
-"Switch to Internal Editor" = "Switch to Internal Editor";
+"Switch to Internal Editor" = "التبديل إلى المحرر الداخلي";

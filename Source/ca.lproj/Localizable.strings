@@ -170,7 +170,7 @@
 "Server" = "Server";
 
 /* An error message title */
-"Server not found" = "Server not found";
+"Server not found" = "No s'ha trobat el servidor";
 
 /* A message title */
 "Server Reachable" = "Server reachable";
