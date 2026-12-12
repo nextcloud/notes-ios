@@ -33,16 +33,16 @@
 "Change Category…" = "Categorie wijzigen…";
 
 /* An error message */
-"Check username and password." = "Gebruikersnaam en wachtwoord controleren.";
+"Check username and password." = "Controleer gebruikersnaam en wachtwoord.";
 
 /* Crash report email subject */
-"NextcloudNotes Crash Report" = "NextcloudNotes foutrapportage";
+"NextcloudNotes Crash Report" = "Foutrapport van NextcloudNotes";
 
 /* No comment provided by engineer. */
 "NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?" = "NextcloudNotes crashte de vorige keer dat het werd gestart. Wil je een rapport sturen naar de ontwikkelaar?";
 
 /* Support email subject */
-"NextcloudNotes Support Request" = "NextcloudNotes ondersteuningsverzoek";
+"NextcloudNotes Support Request" = "Ondersteuningsverzoek voor NextcloudNotes";
 
 /* A button title */
 "Connect" = "Verbinding maken";
@@ -142,7 +142,7 @@
 
 /* A message
    A message to check network connection */
-"Please check network connection and login." = "Controleer de netwerkverbinding en log in.";
+"Please check network connection and login." = "Controleer de netwerkverbinding en je inloggegevens.";
 
 /* Notes modified in the previous thirty days */
 "Previous 30 Days" = "Afgelopen 30 dagen";
@@ -265,7 +265,7 @@
 "Server Address" = "Serveradres";
 "The address of your Nextcloud web interface when you open it in your browser." = "Het adres van je Nextcloud-webinterface wanneer je deze in je browser opent.";
 "The entered server address is invalid." = "Het ingevoerde serveradres is ongeldig.";
-"Accounts from our other apps were found on this device. Would you like to add one of these?" = "Accounts van onze andere apps zijn gevonden op dit apparaat. Wil je één van deze gebruiken?";
+"Accounts from our other apps were found on this device. Would you like to add one of these?" = "Er zijn accounts van onze andere apps gevonden op dit apparaat. Wil je er een toevoegen?";
 "Shared Accounts" = "Gedeelde accounts";
 
 // SettingsView
