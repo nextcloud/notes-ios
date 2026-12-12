@@ -5,7 +5,14 @@
 import UIKit
 
 extension UIApplication {
-    class func topViewController(base: UIViewController? = UIApplication.shared.keyWindow?.rootViewController) -> UIViewController? {
+    class func topViewController() -> UIViewController? {
+        let scenes = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
+        let keyWindow = scenes.first { $0.activationState == .foregroundActive && $0.keyWindow != nil }?.keyWindow
+            ?? scenes.first { $0.activationState == .foregroundInactive && $0.keyWindow != nil }?.keyWindow
+        return topViewController(base: keyWindow?.rootViewController)
+    }
+
+    private class func topViewController(base: UIViewController?) -> UIViewController? {
         if let nav = base as? UINavigationController {
             return topViewController(base: nav.visibleViewController)
         }

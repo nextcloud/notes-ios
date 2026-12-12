@@ -48,14 +48,31 @@ struct NotesListView: View {
         List {
             ForEach(model.sections) { section in
                 if section.hasHeader {
-                    Section(isExpanded: expansionBinding(for: section.title)) {
-                        rows(for: section)
-                    } header: {
-                        if let systemImage = section.systemImage {
-                            Label(section.title, systemImage: systemImage)
-                        } else {
-                            Text(section.title)
+                    let isExpanded = model.isExpanded(section.title)
+                    Section {
+                        if isExpanded {
+                            rows(for: section)
                         }
+                    } header: {
+                        Button {
+                            withAnimation {
+                                model.setExpanded(!isExpanded, for: section.title)
+                            }
+                        } label: {
+                            HStack {
+                                if let systemImage = section.systemImage {
+                                    Label(section.title, systemImage: systemImage)
+                                } else {
+                                    Text(section.title)
+                                }
+                                Spacer()
+                                Image(systemName: isExpanded ? "chevron.down" : "chevron.right")
+                                    .accessibilityHidden(true)
+                            }
+                            .contentShape(Rectangle())
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityValue(isExpanded ? Text("Expanded") : Text("Collapsed"))
                     }
                 } else {
                     rows(for: section)
@@ -152,13 +169,6 @@ struct NotesListView: View {
                 Label(String(localized: "Delete", comment: "Action to delete a note"), systemImage: "trash")
             }
         }
-    }
-
-    private func expansionBinding(for title: String) -> Binding<Bool> {
-        Binding(
-            get: { model.isExpanded(title) },
-            set: { model.setExpanded($0, for: title) }
-        )
     }
 
     private func openEditor(for row: NoteListRow) {

@@ -27,7 +27,8 @@ final class Store: Logging, Storing {
     ///
     /// Fetch filtered capability information from the server of the given account.
     ///
-    private func fetchCapabilities(for account: AccountTransferObject) async {
+    @MainActor
+    private func fetchCapabilities(for account: AccountTransferObject, accountSession: UUID) async {
         logger.notice("Fetching capabilities for account \"\(account.id)\"...")
 
         let directEditingSupportsFileIdKeyPath = [
@@ -63,6 +64,7 @@ final class Store: Logging, Storing {
 
         let (_, _, data, error) = await NextcloudKit.shared.getCapabilitiesAsync(account: account.id)
 
+        guard accountSession == NoteSessionManager.shared.accountSession else { return }
         guard error == .success else {
             logger.error("Failed to fetch capabilities: \(error.localizedDescription, privacy: .public)")
             return
@@ -85,6 +87,7 @@ final class Store: Logging, Storing {
         KeychainHelper.serverMicroVersion = capabilities[serverVersionKeyPath]["micro"].int ?? 0
     }
 
+    @MainActor
     func synchronize() {
         guard NoteSessionManager.isOnline else {
             logger.debug("Cancelling synchronization because device is not online.")
@@ -94,6 +97,8 @@ final class Store: Logging, Storing {
         logger.debug("Synchronizing...")
         isSynchronizing = true
 
+        let manager = NoteSessionManager.shared
+        let accountSession = manager.accountSession
         Task {
             for account in accounts {
                 NextcloudKit.shared.appendSession(
@@ -106,12 +111,16 @@ final class Store: Logging, Storing {
                     groupIdentifier: NCBrandOptions.shared.capabilitiesGroup
                 )
 
-                await fetchCapabilities(for: account)
+                await fetchCapabilities(for: account, accountSession: accountSession)
+                guard accountSession == manager.accountSession else { return }
             }
 
-            await NoteSessionManager.shared.status()
-            await NoteSessionManager.shared.settings()
-            await NoteSessionManager.shared.sync()
+            await manager.status()
+            guard accountSession == manager.accountSession else { return }
+            await manager.settings()
+            guard accountSession == manager.accountSession else { return }
+            await manager.sync()
+            guard accountSession == manager.accountSession else { return }
 
             isSynchronizing = false
             logger.debug("Synchronization completed.")
@@ -171,9 +180,12 @@ final class Store: Logging, Storing {
         logger.debug("Completed reloading accounts.")
     }
 
+    @MainActor
     func addAccount(host: URL, name: String, password: String) {
         logger.debug("Creating account for user \"\(name)\" on \"\(host)\"...")
 
+        NoteSessionManager.shared.invalidateAccountSession()
+        isSynchronizing = false
         KeychainHelper.server = host.absoluteString
         KeychainHelper.username = name
         KeychainHelper.password = password
@@ -182,9 +194,13 @@ final class Store: Logging, Storing {
         synchronize()
     }
 
+    @MainActor
     func removeAccount() {
         logger.debug("Removing account...")
 
+        NoteSessionManager.shared.invalidateAccountSession()
+        isSynchronizing = false
+        KeychainHelper.directEditingSupportsFileId = false
         KeychainHelper.server = ""
         KeychainHelper.username = ""
         KeychainHelper.password = ""

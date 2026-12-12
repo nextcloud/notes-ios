@@ -167,7 +167,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
                 _ = url.startAccessingSecurityScopedResource()
                 let content = try String(contentsOf: url, encoding: .utf8)
                 Task {
-                    await NoteSessionManager.shared.add(content: content, category: "")
+                    _ = await NoteSessionManager.shared.add(content: content, category: "")
                 }
                 try FileManager.default.removeItem(at: url)
                 url.stopAccessingSecurityScopedResource()

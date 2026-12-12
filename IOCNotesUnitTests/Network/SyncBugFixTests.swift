@@ -301,6 +301,25 @@ extension NetworkIntegrationTests {
             #expect(fixture.localNotes.map(\.id) == fixture.server.notes.map(\.id))
         }
 
+        @Test("A retried write cannot overwrite a newer edit")
+        func lockedWriteKeepsNewerEdit() async throws {
+            let remote = fixture.server.addNote(title: "Plan", content: "Original")
+            let note = try fixture.seedSynced(remote, content: "First edit")
+            let path = "/notes/\(remote.id)"
+            fixture.server.script("PUT", path, .status(423, delay: .milliseconds(300)))
+
+            let manager = fixture.manager
+            let first = Task { await manager.update(note: note) }
+            try await fixture.waitForRequest("PUT", path)
+            note.content = "Second edit"
+            await manager.update(note: note)
+            await first.value
+
+            #expect(fixture.server.note(id: remote.id)?.content == "Second edit")
+            #expect(note.content == "Second edit")
+            #expect(!note.updateNeeded)
+        }
+
         @Test("Opening a clean note deleted on the server neither re-creates nor deletes it")
         func openRemotelyDeletedNote() async throws {
             let remote = fixture.server.addNote(title: "Gone")
@@ -358,6 +377,53 @@ extension NetworkIntegrationTests {
 
             #expect(fixture.server.notes.isEmpty)
             #expect(fixture.localNotes.isEmpty)
+        }
+
+        @Test("A delayed list cannot replace an edit saved after the request started")
+        func slowListKeepsSavedEdit() async throws {
+            let remote = fixture.server.addNote(title: "Plan", content: "Original")
+            let note = try fixture.seedSynced(remote)
+            fixture.server.script("GET", "/notes", .delay(.milliseconds(300)))
+
+            let manager = fixture.manager
+            let sync = Task { await manager.sync() }
+            try await fixture.waitForRequest("GET", "/notes")
+            note.content = "Saved edit"
+            await manager.update(note: note)
+            await sync.value
+
+            #expect(fixture.localNote(id: remote.id)?.content == "Saved edit")
+            #expect(fixture.server.note(id: remote.id)?.content == "Saved edit")
+        }
+
+        @Test("A list response from an ended account session cannot refill the cache")
+        func endingAccountSessionDiscardsList() async throws {
+            fixture.server.addNote(title: "Previous account")
+            fixture.server.script("GET", "/notes", .delay(.milliseconds(300)))
+
+            let manager = fixture.manager
+            let sync = Task { await manager.sync() }
+            try await fixture.waitForRequest("GET", "/notes")
+            manager.invalidateAccountSession()
+            Note.reset()
+            await sync.value
+
+            #expect(fixture.localNotes.isEmpty)
+            #expect(KeychainHelper.eTag.isEmpty)
+            #expect(KeychainHelper.lastModified == 0)
+        }
+
+        @Test("Direct editing uses the same account identifier as sync for subdirectory installs")
+        func directEditingAccountKeepsServerPath() {
+            KeychainHelper.server = "https://example.test:8443/cloud/index.php/"
+            let syncAccount = AccountTransferObject(
+                baseURL: "https://example.test:8443/cloud",
+                password: "",
+                serverVersion: ServerVersionTransferObject(major: 35, minor: 0, micro: 0),
+                userId: KeychainHelper.username
+            )
+
+            #expect(KeychainHelper.account == syncAccount.id)
         }
 
         // MARK: Offline mode
