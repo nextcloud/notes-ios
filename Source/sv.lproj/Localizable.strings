@@ -8,7 +8,7 @@
 "A server installation could not be found. Check the server address." = "Det gick inte att hitta en serverinstallation. Kontrollera serveradressen.";
 
 /* Acknowledgements */
-"Acknowledgements" = "Erkännanden";
+"Acknowledgements" = "Tack";
 
 /* Title of alert for adding a category */
 "Add Category" = "Lägg till kategori";
@@ -27,10 +27,10 @@
 "Category" = "Kategori";
 
 /* Action to change category of a note */
-"Category…" = "Kategori …";
+"Category…" = "Kategori…";
 
 /* Action to change category of a note */
-"Change Category…" = "Ändra kategori …";
+"Change Category…" = "Ändra kategori…";
 
 /* An error message */
 "Check username and password." = "Kontrollera användarnamn och lösenord.";
@@ -39,7 +39,7 @@
 "NextcloudNotes Crash Report" = "Kraschrapport för Nextcloud Notes";
 
 /* No comment provided by engineer. */
-"NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?" = "NextcloudNotes kraschade förra gången det startades. Vill du skicka en rapport till utvecklaren?";
+"NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?" = "Nextcloud Notes kraschade vid den senaste starten. Vill du skicka en rapport till utvecklaren?";
 
 /* Support email subject */
 "NextcloudNotes Support Request" = "Supportbegäran för Nextcloud Notes";
@@ -135,7 +135,7 @@
 "OK" = "OK";
 
 /* Title for Open In activity */
-"Open in…" = "Öppna i …";
+"Open in…" = "Öppna i…";
 
 /* A menu option for sharing in plain text format */
 "Plain Text" = "Oformaterad text";
@@ -161,7 +161,7 @@
 "Rename the note" = "Byt namn på anteckningen";
 
 /* Action to change title of a note */
-"Rename…" = "Byt namn …";
+"Rename…" = "Byt namn…";
 
 /* A menu option for sharing in rich text format */
 "Rich Text" = "Formaterad text";
@@ -264,7 +264,7 @@
 "Close" = "Stäng";
 "Server Address" = "Serveradress";
 "The address of your Nextcloud web interface when you open it in your browser." = "Adressen till Nextclouds webbgränssnitt när du öppnar det i webbläsaren.";
-"The entered server address is invalid." = "Den angivna serveradressen är ogiltig.";
+"The entered server address is invalid." = "Serveradressen du angav är ogiltig.";
 "Accounts from our other apps were found on this device. Would you like to add one of these?" = "Konton från våra andra appar har hittats på den här enheten. Vill du lägga till ett av dem?";
 "Shared Accounts" = "Delade konton";
 
@@ -275,13 +275,13 @@
 "Synchronize on Start" = "Synkronisera vid start";
 "Offline Mode" = "Offlineläge";
 "Server Settings" = "Serverinställningar";
-"Notes Path" = "Sökväg för anteckningar";
+"Notes Path" = "Sökväg till anteckningar";
 "Internal Editor" = "Intern redigerare";
 "File Extension" = "Filändelse";
-"About This App" = "Om denna app";
+"About This App" = "Om appen";
 "Client Version" = "Klientversion";
 "Server Version" = "Serverversion";
-"Privacy and Legal Policy" = "Integritets- och rättspolicy";
+"Privacy and Legal Policy" = "Integritetspolicy och juridiska villkor";
 "Show Source Code on GitHub" = "Visa källkod på GitHub";
 "Logout" = "Logga ut";
 "Are you sure you want to log out?" = "Är du säker på att du vill logga ut?";
@@ -292,7 +292,7 @@
 "Welcome to %@" = "Välkommen till %@";
 
 /* Onboarding feature title. */
-"Your Data, Your Control" = "Dina data, din kontroll";
+"Your Data, Your Control" = "Du bestämmer över dina data";
 
 /* Onboarding feature description. */
 "Keep your data secure and under your control." = "Håll dina data säkra och under din kontroll.";
@@ -304,10 +304,10 @@
 "Work together and exchange files securely." = "Arbeta tillsammans och dela filer på ett säkert sätt.";
 
 /* Onboarding feature title. */
-"Always in Sync" = "Alltid synkroniserad";
+"Always in Sync" = "Alltid synkroniserade";
 
 /* Onboarding feature description. */
-"Your notes stay up to date across all your devices." = "Dina anteckningar hålls uppdaterade på alla dina enheter.";
+"Your notes stay up to date across all your devices." = "Dina anteckningar är alltid uppdaterade på alla dina enheter.";
 
 /* Onboarding feature title. */
 "Works Offline" = "Fungerar offline";
