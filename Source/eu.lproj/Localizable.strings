@@ -289,7 +289,7 @@
 "Settings" = "Settings";
 
 /* Onboarding title. The placeholder is the app name. */
-"Welcome to %@" = "Welcome to %@";
+"Welcome to %@" = "Ongi etorri %@(e)ra";
 
 /* Onboarding feature title. */
 "Your Data, Your Control" = "Your Data, Your Control";
