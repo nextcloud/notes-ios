@@ -145,10 +145,10 @@
 "Please check network connection and login." = "Verifique a conexão de rede e faça login.";
 
 /* Notes modified in the previous thirty days */
-"Previous 30 Days" = "Previous 30 Days";
+"Previous 30 Days" = "Últimos 30 dias";
 
 /* Notes modified in the previous seven days */
-"Previous 7 Days" = "Previous 7 Days";
+"Previous 7 Days" = "Últimos 7 dias";
 
 /* A button title */
 "Reconnect" = "Reconectar";
