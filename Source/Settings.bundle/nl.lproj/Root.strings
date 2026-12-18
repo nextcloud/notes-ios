@@ -13,7 +13,7 @@
 
 "Caution: Turning the switch on will remove all notes locally. Unsynced changes will be lost. Use only if you are experiencing problems." = "Let op: hiermee worden alle notities lokaal verwijderd. Niet-gesynchroniseerde wijzigingen gaan verloren. Gebruik dit alleen om problemen te verhelpen.";
 
-"Reset local notes database" = "Lokale notitiedatabase opnieuw instellen";
+"Reset local notes database" = "Lokale notitiedatabase wissen";
 
 "Third-party licenses" = "Licenties van derden";
 
