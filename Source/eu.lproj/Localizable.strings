@@ -1,24 +1,24 @@
 /* Crash report email body placeholder */
-"<Please provide as much details as possible about what you were doing when the crash occurred.>" = "<Please provide as much details as possible about what you were doing when the crash occurred.>";
+"<Please provide as much details as possible about what you were doing when the crash occurred.>" = "<Eman huts-egitea gertatu zenean egiten ari zinenari buruzko ahalik eta xehetasun gehien.>";
 
 /* Support email body placeholder */
-"<Please state your question or problem here>" = "Please state your question or problem here";
+"<Please state your question or problem here>" = "Idatzi hemen zure galdera edo arazoa";
 
 /* An error message */
-"A server installation could not be found. Check the server address." = "A server installation could not be found. Check the server address.";
+"A server installation could not be found. Check the server address." = "Ezin izan da zerbitzariaren instalaziorik aurkitu. Egiaztatu zerbitzariaren helbidea.";
 
 /* Acknowledgements */
 "Acknowledgements" = "Aintzatespenak";
 
 /* Title of alert for adding a category */
-"Add Category" = "Add category";
+"Add Category" = "Gehitu kategoria";
 
 /* Item to show all notes */
 "All" = "Denak";
 
 /* A menu action
    A menu option for cancelling */
-"Cancel" = "Cancel";
+"Cancel" = "Utzi";
 
 /* Header title, categories */
 "CATEGORIES" = "KATEGORIAK";
@@ -27,76 +27,76 @@
 "Category" = "Kategoria";
 
 /* Action to change category of a note */
-"Category…" = "Category…";
+"Category…" = "Kategoria…";
 
 /* Action to change category of a note */
-"Change Category…" = "Change category…";
+"Change Category…" = "Aldatu kategoria…";
 
 /* An error message */
-"Check username and password." = "Check username and password.";
+"Check username and password." = "Egiaztatu erabiltzaile-izena eta pasahitza.";
 
 /* Crash report email subject */
-"NextcloudNotes Crash Report" = "NextcloudNotes Crash Report";
+"NextcloudNotes Crash Report" = "NextcloudNotes huts-egite txostena";
 
 /* No comment provided by engineer. */
-"NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?" = "NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?";
+"NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?" = "NextcloudNotes-ek huts egin zuen abiarazi zen azken aldian. Txosten bat bidali nahi diozu garatzaileari?";
 
 /* Support email subject */
-"NextcloudNotes Support Request" = "NextcloudNotes Support Request";
+"NextcloudNotes Support Request" = "NextcloudNotes laguntza-eskaera";
 
 /* A button title */
 "Connect" = "Konektatu";
 
 /* Status information, connected */
-"Connected to Notes on the server" = "Connected to Notes on the server";
+"Connected to Notes on the server" = "Zerbitzariko Oharrak aplikaziora konektatuta";
 
 /* An error message title */
-"Connection failure" = "Connection failure";
+"Connection failure" = "Konexio-hutsegitea";
 
 /* Alert view title */
-"Crash Detected" = "Crash detected";
+"Crash Detected" = "Huts-egitea detektatu da";
 
 /* Action to delete a note */
-"Delete" = "Delete";
+"Delete" = "Ezabatu";
 
 /* A menu action */
 "Delete Note" = "Ezabatu oharra";
 
 /* Prompt on alert for adding a category */
-"Enter a name for the new category" = "Enter a name for the new category";
+"Enter a name for the new category" = "Sartu kategoria berriaren izena";
 
 /* The title of an error message */
-"Error Adding Note" = "Error adding note";
+"Error Adding Note" = "Errorea oharra gehitzean";
 
 /* The title of an error message */
-"Error Deleting Note" = "Error deleting note";
+"Error Deleting Note" = "Errorea oharra ezabatzean";
 
 /* The title of an error message */
-"Error Getting Note" = "Error getting note";
+"Error Getting Note" = "Errorea oharra eskuratzean";
 
 /* The title of an error message */
-"Error Syncing Notes" = "Error syncing notes";
+"Error Syncing Notes" = "Errorea oharrak sinkronizatzean";
 
 /* The title of an error message */
-"Error Updating Note" = "Error updating note";
+"Error Updating Note" = "Errorea oharra eguneratzean";
 
 /* The title of an error message */
-"Error Updating Notes" = "Error updating notes";
+"Error Updating Notes" = "Errorea oharrak eguneratzean";
 
 /* An error message */
-"Failed to connect to a server. Check your settings." = "Failed to connect to a server. Check your settings.";
+"Failed to connect to a server. Check your settings." = "Ezin izan da zerbitzari batera konektatu. Egiaztatu zure ezarpenak.";
 
 /* Item to show favorite notes */
-"Favorites" = "Favorites";
+"Favorites" = "Gogokoak";
 
 /* A menu option for plain sharing in html format */
 "HTML" = "HTML";
 
 /* A status label indicating that the user is logged in */
-"Logged In" = "Logged in";
+"Logged In" = "Saioa hasita";
 
 /* Header title, main */
-"MAIN" = "MAIN";
+"MAIN" = "NAGUSIA";
 
 /* A menu option for sharing in markdown format */
 "Markdown" = "Markdown";
@@ -105,10 +105,10 @@
 "New note" = "Ohar berria";
 
 /* No comment provided by engineer. */
-"No thanks" = "No thanks";
+"No thanks" = "Ez, eskerrik asko";
 
 /* Status information, not connected */
-"Not connected to Notes on a server" = "Not connected to Notes on a server";
+"Not connected to Notes on a server" = "Ez dago zerbitzari bateko Oharrak aplikaziora konektatuta";
 
 /* A status label indicating that the user is not logged in */
 "Not Logged In" = "Saioa hasi gabe";
@@ -117,38 +117,38 @@
 "Not logged in" = "Saioa hasi gabe";
 
 /* Title of the hint shown when pull-to-refresh cannot sync */
-"Not Synchronized" = "Not Synchronized";
+"Not Synchronized" = "Sinkronizatu gabe";
 
 /* Title of alert to change title */
-"Note Title" = "Note title";
+"Note Title" = "Oharraren izenburua";
 
 /* An error message */
-"Notes could not be found on your server. Make sure it is installed and enabled" = "Notes could not be found on your server. Make sure it is installed and enabled";
+"Notes could not be found on your server. Make sure it is installed and enabled" = "Ezin izan da Oharrak aurkitu zure zerbitzarian. Ziurtatu instalatuta eta gaituta dagoela";
 
 /* An error message title */
-"Notes not found" = "Notes not found";
+"Notes not found" = "Ez da Oharrak aurkitu";
 
 /* Shown when pull-to-refresh is used in offline mode */
-"Offline Mode is on. Turn it off in Settings to sync." = "Offline Mode is on. Turn it off in Settings to sync.";
+"Offline Mode is on. Turn it off in Settings to sync." = "Lineaz kanpoko modua aktibatuta dago. Desaktibatu Ezarpenetan sinkronizatzeko.";
 
 /* Button, OK */
 "OK" = "Ados";
 
 /* Title for Open In activity */
-"Open in…" = "Open in…";
+"Open in…" = "Ireki honekin…";
 
 /* A menu option for sharing in plain text format */
 "Plain Text" = "Testu soila";
 
 /* A message
    A message to check network connection */
-"Please check network connection and login." = "Please check network connection and login.";
+"Please check network connection and login." = "Egiaztatu sareko konexioa eta saio-hasiera.";
 
 /* Notes modified in the previous thirty days */
-"Previous 30 Days" = "Previous 30 Days";
+"Previous 30 Days" = "Aurreko 30 egunak";
 
 /* Notes modified in the previous seven days */
-"Previous 7 Days" = "Previous 7 Days";
+"Previous 7 Days" = "Aurreko 7 egunak";
 
 /* A button title */
 "Reconnect" = "Berriro konektatu";
@@ -158,10 +158,10 @@
 "Rename" = "Izena aldatu";
 
 /* Message of alert to change title */
-"Rename the note" = "Rename the note";
+"Rename the note" = "Aldatu oharraren izena";
 
 /* Action to change title of a note */
-"Rename…" = "Rename…";
+"Rename…" = "Aldatu izena…";
 
 /* A menu option for sharing in rich text format */
 "Rich Text" = "Testu aberastua";
@@ -173,35 +173,35 @@
 "Server not found" = "Ez da zerbitzaria aurkitu";
 
 /* A message title */
-"Server Reachable" = "Server reachable";
+"Server Reachable" = "Zerbitzaria eskuragarri";
 
 /* Title of a menu with sharing options */
-"Share Note As" = "Share note as";
+"Share Note As" = "Partekatu oharra honela";
 
 /* A message */
-"The network connection is working properly." = "The network connection is working properly.";
+"The network connection is working properly." = "Sareko konexioa behar bezala dabil.";
 
 /* An error message */
-"The note does not exist" = "The note does not exist";
+"The note does not exist" = "Oharra ez da existitzen";
 
 /* Shown when pull-to-refresh is used without a connection to the server */
-"The server is not reachable." = "The server is not reachable.";
+"The server is not reachable." = "Ezin da zerbitzarira iritsi.";
 
 /* An error message */
-"This note is read-only and cannot be deleted." = "This note is read-only and cannot be deleted.";
+"This note is read-only and cannot be deleted." = "Ohar hau irakurtzeko soilik da eta ezin da ezabatu.";
 
 /* An error message */
-"This note is read-only. Your changes were not saved." = "This note is read-only. Your changes were not saved.";
+"This note is read-only. Your changes were not saved." = "Ohar hau irakurtzeko soilik da. Zure aldaketak ez dira gorde.";
 
 /* Notes modified today */
 "Today" = "Gaur";
 
 /* Alert message for selecting server brand */
-"Unable to automatically detect type of server.\nPlease select:" = "Unable to automatically detect type of server.\nPlease select:";
+"Unable to automatically detect type of server.\nPlease select:" = "Ezin da zerbitzari mota automatikoki detektatu.\nHautatu:";
 
 /* A message title
    The title of an error message */
-"Unable to Reach Server" = "Unable to reach server";
+"Unable to Reach Server" = "Ezin da zerbitzarira iritsi";
 
 /* An error message title */
 "Unauthorized" = "Baimenik gabe";
@@ -210,31 +210,31 @@
 "Uncategorized" = "Sailkatu gabe";
 
 /* Message with Notes version, product name and version */
-"Using Notes %1$@ on %2$@ %3$@." = "Using Notes %1$@ on %2$@ %3$@.";
+"Using Notes %1$@ on %2$@ %3$@." = "Oharrak %1$@ erabiltzen %2$@ %3$@ zerbitzarian.";
 
 /* No comment provided by engineer. */
-"Yes, please!" = "Yes, please!";
+"Yes, please!" = "Bai, mesedez!";
 
 /* HUD subtitle when checking server capabilities */
-"Checking server capabilities" = "Checking server capabilities";
+"Checking server capabilities" = "Zerbitzariaren gaitasunak egiaztatzen";
 
 /* HUD subtitle when checking server settings */
-"Checking server settings" = "Checking server settings";
+"Checking server settings" = "Zerbitzariaren ezarpenak egiaztatzen";
 
 /* HUD subtitle when checking server status */
-"Checking server status" = "Checking server status";
+"Checking server status" = "Zerbitzariaren egoera egiaztatzen";
 
 /* No comment provided by engineer. */
-"Connection error" = "Connection error";
+"Connection error" = "Konexio-errorea";
 
 /* No comment provided by engineer. */
 "Do you want to connect to the server anyway?" = "Zerbitzarira konektatu nahi duzu hala ere?";
 
 /* An error message title */
-"Error" = "Error";
+"Error" = "Errorea";
 
 /* No comment provided by engineer. */
-"No" = "No";
+"No" = "Ez";
 
 /* Title of alert to change notes folder */
 "Notes Folder" = "Oharren karpeta";
@@ -243,89 +243,89 @@
 "PDF" = "PDF";
 
 /* Caption of Save button */
-"Save" = "Save";
+"Save" = "Gorde";
 
 /* No comment provided by engineer. */
 "The certificate for this server is invalid" = "Zerbitzari honen ziurtagiria baliogabea da";
 
 /* No comment provided by engineer. */
-"View Certificate" = "View certificate";
+"View Certificate" = "Ikusi ziurtagiria";
 
 /* No comment provided by engineer. */
-"Yes" = "Yes";
+"Yes" = "Bai";
 
 // NEXTCLOUD
 "Select the account to add"   = "Hautatu gehitzeko kontua";
 
-"Notes" = "Notes";
+"Notes" = "Oharrak";
 
-"Cancel" = "Cancel";
-"Scan QR Code" = "Scan QR Code";
+"Cancel" = "Utzi";
+"Scan QR Code" = "Eskaneatu QR kodea";
 "Close" = "Itxi";
-"Server Address" = "Server Address";
-"The address of your Nextcloud web interface when you open it in your browser." = "The address of your Nextcloud web interface when you open it in your browser.";
-"The entered server address is invalid." = "The entered server address is invalid.";
-"Accounts from our other apps were found on this device. Would you like to add one of these?" = "Accounts from our other apps were found on this device. Would you like to add one of these?";
-"Shared Accounts" = "Shared Accounts";
+"Server Address" = "Zerbitzariaren helbidea";
+"The address of your Nextcloud web interface when you open it in your browser." = "Zure Nextcloud web-interfazearen helbidea, nabigatzailean irekitzen duzunean.";
+"The entered server address is invalid." = "Sartutako zerbitzari-helbidea baliogabea da.";
+"Accounts from our other apps were found on this device. Would you like to add one of these?" = "Gure beste aplikazio batzuetako kontuak aurkitu dira gailu honetan. Horietako bat gehitu nahi duzu?";
+"Shared Accounts" = "Partekatutako kontuak";
 
 // SettingsView
-"Account" = "Account";
-"Log Out" = "Log Out";
-"Synchronization" = "Synchronization";
-"Synchronize on Start" = "Synchronize on Start";
-"Offline Mode" = "Offline Mode";
-"Server Settings" = "Server Settings";
-"Notes Path" = "Notes Path";
-"Internal Editor" = "Internal Editor";
+"Account" = "Kontua";
+"Log Out" = "Amaitu saioa";
+"Synchronization" = "Sinkronizazioa";
+"Synchronize on Start" = "Sinkronizatu abiaraztean";
+"Offline Mode" = "Lineaz kanpoko modua";
+"Server Settings" = "Zerbitzariaren ezarpenak";
+"Notes Path" = "Oharren bide-izena";
+"Internal Editor" = "Barneko editorea";
 "File Extension" = "Fitxategi-luzapena";
-"About This App" = "About This App";
-"Client Version" = "Client Version";
-"Server Version" = "Server Version";
+"About This App" = "Aplikazio honi buruz";
+"Client Version" = "Bezeroaren bertsioa";
+"Server Version" = "Zerbitzariaren bertsioa";
 "Privacy and Legal Policy" = "Pribatutasun eta legedi politika";
-"Show Source Code on GitHub" = "Show Source Code on GitHub";
-"Logout" = "Logout";
-"Are you sure you want to log out?" = "Are you sure you want to log out?";
-"Enter a name for the folder where notes should be saved on the server" = "Enter a name for the folder where notes should be saved on the server";
-"Settings" = "Settings";
+"Show Source Code on GitHub" = "Erakutsi iturburu-kodea GitHub-en";
+"Logout" = "Amaitu saioa";
+"Are you sure you want to log out?" = "Ziur zaude saioa amaitu nahi duzula?";
+"Enter a name for the folder where notes should be saved on the server" = "Sartu zerbitzarian oharrak gordeko diren karpetaren izena";
+"Settings" = "Ezarpenak";
 
 /* Onboarding title. The placeholder is the app name. */
 "Welcome to %@" = "Ongi etorri %@(e)ra";
 
 /* Onboarding feature title. */
-"Your Data, Your Control" = "Your Data, Your Control";
+"Your Data, Your Control" = "Zure datuak, zure kontrolpean";
 
 /* Onboarding feature description. */
-"Keep your data secure and under your control." = "Keep your data secure and under your control.";
+"Keep your data secure and under your control." = "Mantendu zure datuak seguru eta zure kontrolpean.";
 
 /* Onboarding feature title. */
-"Secure Collaboration" = "Secure Collaboration";
+"Secure Collaboration" = "Elkarlan segurua";
 
 /* Onboarding feature description. */
-"Work together and exchange files securely." = "Work together and exchange files securely.";
+"Work together and exchange files securely." = "Lan egin elkarrekin eta trukatu fitxategiak modu seguruan.";
 
 /* Onboarding feature title. */
-"Always in Sync" = "Always in Sync";
+"Always in Sync" = "Beti sinkronizatuta";
 
 /* Onboarding feature description. */
-"Your notes stay up to date across all your devices." = "Your notes stay up to date across all your devices.";
+"Your notes stay up to date across all your devices." = "Zure oharrak eguneratuta mantentzen dira zure gailu guztietan.";
 
 /* Onboarding feature title. */
-"Works Offline" = "Works Offline";
+"Works Offline" = "Lineaz kanpo funtzionatzen du";
 
 /* Onboarding feature description. */
-"Keep writing even without a connection." = "Keep writing even without a connection.";
+"Keep writing even without a connection." = "Jarraitu idazten konexiorik gabe ere.";
 
 /* Accessibility label of the button with more note actions */
-"More" = "More";
+"More" = "Gehiago";
 
 /* Action to preview a note */
 "Preview" = "Aurreikuspena";
 
 /* Action to share a note */
-"Share" = "Share";
+"Share" = "Partekatu";
 
 /* Direct editing failure followed by the underlying error */
-"Cannot open file for direct editing: %@" = "Cannot open file for direct editing: %@";
+"Cannot open file for direct editing: %@" = "Ezin da fitxategia ireki zuzenean editatzeko: %@";
 
 /* Action offered when the collaborative editor fails to load */
-"Switch to Internal Editor" = "Switch to Internal Editor";
+"Switch to Internal Editor" = "Aldatu barneko editorera";
