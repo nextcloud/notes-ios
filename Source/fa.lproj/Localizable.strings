@@ -45,16 +45,16 @@
 "NextcloudNotes Support Request" = "درخواست پشتیبانی یادداشت‌های Nextcloud";
 
 /* A button title */
-"Connect" = "Connect";
+"Connect" = "اتصال";
 
 /* Status information, connected */
-"Connected to Notes on the server" = "Connected to Notes on the server";
+"Connected to Notes on the server" = "به یادداشت‌ها روی سرور متصل است";
 
 /* An error message title */
-"Connection failure" = "Connection failure";
+"Connection failure" = "خطای اتصال";
 
 /* Alert view title */
-"Crash Detected" = "Crash detected";
+"Crash Detected" = "خرابی شناسایی شد";
 
 /* Action to delete a note */
 "Delete" = "حذف";
@@ -63,28 +63,28 @@
 "Delete Note" = "حذف یادداشت";
 
 /* Prompt on alert for adding a category */
-"Enter a name for the new category" = "Enter a name for the new category";
+"Enter a name for the new category" = "نامی برای دسته‌بندی جدید وارد کنید";
 
 /* The title of an error message */
-"Error Adding Note" = "Error adding note";
+"Error Adding Note" = "خطا در افزودن یادداشت";
 
 /* The title of an error message */
-"Error Deleting Note" = "Error deleting note";
+"Error Deleting Note" = "خطا در حذف یادداشت";
 
 /* The title of an error message */
-"Error Getting Note" = "Error getting note";
+"Error Getting Note" = "خطا در دریافت یادداشت";
 
 /* The title of an error message */
-"Error Syncing Notes" = "Error syncing notes";
+"Error Syncing Notes" = "خطا در همگام‌سازی یادداشت‌ها";
 
 /* The title of an error message */
-"Error Updating Note" = "Error updating note";
+"Error Updating Note" = "خطا در به‌روزرسانی یادداشت";
 
 /* The title of an error message */
-"Error Updating Notes" = "Error updating notes";
+"Error Updating Notes" = "خطا در به‌روزرسانی یادداشت‌ها";
 
 /* An error message */
-"Failed to connect to a server. Check your settings." = "Failed to connect to a server. Check your settings.";
+"Failed to connect to a server. Check your settings." = "اتصال به سرور ناموفق بود. تنظیمات خود را بررسی کنید.";
 
 /* Item to show favorite notes */
 "Favorites" = "برگزیده‌ها";
@@ -93,10 +93,10 @@
 "HTML" = "HTML";
 
 /* A status label indicating that the user is logged in */
-"Logged In" = "Logged in";
+"Logged In" = "وارد شده";
 
 /* Header title, main */
-"MAIN" = "MAIN";
+"MAIN" = "اصلی";
 
 /* A menu option for sharing in markdown format */
 "Markdown" = "Markdown";
@@ -105,31 +105,31 @@
 "New note" = "یادداشت جدید";
 
 /* No comment provided by engineer. */
-"No thanks" = "No thanks";
+"No thanks" = "نه، متشکرم";
 
 /* Status information, not connected */
-"Not connected to Notes on a server" = "Not connected to Notes on a server";
+"Not connected to Notes on a server" = "به یادداشت‌ها روی سرور متصل نیست";
 
 /* A status label indicating that the user is not logged in */
-"Not Logged In" = "Not logged in";
+"Not Logged In" = "وارد نشده";
 
 /* Message about not being logged in */
-"Not logged in" = "Not logged in";
+"Not logged in" = "وارد نشده";
 
 /* Title of the hint shown when pull-to-refresh cannot sync */
-"Not Synchronized" = "Not Synchronized";
+"Not Synchronized" = "همگام‌سازی نشد";
 
 /* Title of alert to change title */
-"Note Title" = "Note title";
+"Note Title" = "عنوان یادداشت";
 
 /* An error message */
-"Notes could not be found on your server. Make sure it is installed and enabled" = "Notes could not be found on your server. Make sure it is installed and enabled";
+"Notes could not be found on your server. Make sure it is installed and enabled" = "برنامه یادداشت‌ها روی سرور شما یافت نشد. مطمئن شوید که نصب و فعال شده است";
 
 /* An error message title */
-"Notes not found" = "Notes not found";
+"Notes not found" = "یادداشت‌ها یافت نشد";
 
 /* Shown when pull-to-refresh is used in offline mode */
-"Offline Mode is on. Turn it off in Settings to sync." = "Offline Mode is on. Turn it off in Settings to sync.";
+"Offline Mode is on. Turn it off in Settings to sync." = "حالت آفلاین روشن است. برای همگام‌سازی، آن را در تنظیمات خاموش کنید.";
 
 /* Button, OK */
 "OK" = "تایید";
@@ -142,87 +142,87 @@
 
 /* A message
    A message to check network connection */
-"Please check network connection and login." = "Please check network connection and login.";
+"Please check network connection and login." = "لطفاً اتصال شبکه و ورود را بررسی کنید.";
 
 /* Notes modified in the previous thirty days */
-"Previous 30 Days" = "Previous 30 Days";
+"Previous 30 Days" = "۳۰ روز گذشته";
 
 /* Notes modified in the previous seven days */
-"Previous 7 Days" = "Previous 7 Days";
+"Previous 7 Days" = "۷ روز گذشته";
 
 /* A button title */
-"Reconnect" = "Reconnect";
+"Reconnect" = "اتصال مجدد";
 
 /* Action to change title of a note
    Caption of Rename button */
 "Rename" = "تغییر نام";
 
 /* Message of alert to change title */
-"Rename the note" = "Rename the note";
+"Rename the note" = "تغییر نام یادداشت";
 
 /* Action to change title of a note */
-"Rename…" = "Rename…";
+"Rename…" = "تغییر نام…";
 
 /* A menu option for sharing in rich text format */
 "Rich Text" = "متن غنی";
 
 /* Alert title for selecting server brand */
-"Server" = "Server";
+"Server" = "سرور";
 
 /* An error message title */
-"Server not found" = "Server not found";
+"Server not found" = "سرور یافت نشد";
 
 /* A message title */
-"Server Reachable" = "Server reachable";
+"Server Reachable" = "سرور در دسترس است";
 
 /* Title of a menu with sharing options */
-"Share Note As" = "Share note as";
+"Share Note As" = "اشتراک‌گذاری یادداشت به‌صورت";
 
 /* A message */
-"The network connection is working properly." = "The network connection is working properly.";
+"The network connection is working properly." = "اتصال شبکه به‌درستی کار می‌کند.";
 
 /* An error message */
-"The note does not exist" = "The note does not exist";
+"The note does not exist" = "یادداشت وجود ندارد";
 
 /* Shown when pull-to-refresh is used without a connection to the server */
-"The server is not reachable." = "The server is not reachable.";
+"The server is not reachable." = "سرور در دسترس نیست.";
 
 /* An error message */
-"This note is read-only and cannot be deleted." = "This note is read-only and cannot be deleted.";
+"This note is read-only and cannot be deleted." = "این یادداشت فقط خواندنی است و قابل حذف نیست.";
 
 /* An error message */
-"This note is read-only. Your changes were not saved." = "This note is read-only. Your changes were not saved.";
+"This note is read-only. Your changes were not saved." = "این یادداشت فقط خواندنی است. تغییرات شما ذخیره نشد.";
 
 /* Notes modified today */
 "Today" = "امروز";
 
 /* Alert message for selecting server brand */
-"Unable to automatically detect type of server.\nPlease select:" = "Unable to automatically detect type of server.\nPlease select:";
+"Unable to automatically detect type of server.\nPlease select:" = "تشخیص خودکار نوع سرور ممکن نیست.\nلطفاً انتخاب کنید:";
 
 /* A message title
    The title of an error message */
-"Unable to Reach Server" = "Unable to reach server";
+"Unable to Reach Server" = "دسترسی به سرور ممکن نیست";
 
 /* An error message title */
-"Unauthorized" = "Unauthorized";
+"Unauthorized" = "غیرمجاز";
 
 /* Text displayed for notes not assigned to a category */
 "Uncategorized" = "بدون دسته‌بندی";
 
 /* Message with Notes version, product name and version */
-"Using Notes %1$@ on %2$@ %3$@." = "Using Notes %1$@ on %2$@ %3$@.";
+"Using Notes %1$@ on %2$@ %3$@." = "استفاده از یادداشت‌ها %1$@ روی %2$@ %3$@.";
 
 /* No comment provided by engineer. */
-"Yes, please!" = "Yes, please!";
+"Yes, please!" = "بله، لطفاً!";
 
 /* HUD subtitle when checking server capabilities */
-"Checking server capabilities" = "Checking server capabilities";
+"Checking server capabilities" = "در حال بررسی قابلیت‌های سرور";
 
 /* HUD subtitle when checking server settings */
-"Checking server settings" = "Checking server settings";
+"Checking server settings" = "در حال بررسی تنظیمات سرور";
 
 /* HUD subtitle when checking server status */
-"Checking server status" = "Checking server status";
+"Checking server status" = "در حال بررسی وضعیت سرور";
 
 /* No comment provided by engineer. */
 "Connection error" = "Connection error";
@@ -249,7 +249,7 @@
 "The certificate for this server is invalid" = "حجم فایل معتبر نیست";
 
 /* No comment provided by engineer. */
-"View Certificate" = "View certificate";
+"View Certificate" = "مشاهده گواهی";
 
 /* No comment provided by engineer. */
 "Yes" = "بله";
@@ -289,31 +289,31 @@
 "Settings" = "تنظیمات";
 
 /* Onboarding title. The placeholder is the app name. */
-"Welcome to %@" = "Welcome to %@";
+"Welcome to %@" = "به %@ خوش آمدید";
 
 /* Onboarding feature title. */
-"Your Data, Your Control" = "Your Data, Your Control";
+"Your Data, Your Control" = "داده‌های شما، کنترل شما";
 
 /* Onboarding feature description. */
-"Keep your data secure and under your control." = "Keep your data secure and under your control.";
+"Keep your data secure and under your control." = "داده‌های خود را امن و تحت کنترل خود نگه دارید.";
 
 /* Onboarding feature title. */
-"Secure Collaboration" = "Secure Collaboration";
+"Secure Collaboration" = "همکاری امن";
 
 /* Onboarding feature description. */
-"Work together and exchange files securely." = "Work together and exchange files securely.";
+"Work together and exchange files securely." = "با هم کار کنید و فایل‌ها را به‌صورت امن تبادل کنید.";
 
 /* Onboarding feature title. */
-"Always in Sync" = "Always in Sync";
+"Always in Sync" = "همیشه همگام";
 
 /* Onboarding feature description. */
-"Your notes stay up to date across all your devices." = "Your notes stay up to date across all your devices.";
+"Your notes stay up to date across all your devices." = "یادداشت‌های شما در همه دستگاه‌هایتان به‌روز می‌مانند.";
 
 /* Onboarding feature title. */
-"Works Offline" = "Works Offline";
+"Works Offline" = "کار به‌صورت آفلاین";
 
 /* Onboarding feature description. */
-"Keep writing even without a connection." = "Keep writing even without a connection.";
+"Keep writing even without a connection." = "حتی بدون اتصال هم به نوشتن ادامه دهید.";
 
 /* Accessibility label of the button with more note actions */
 "More" = "بیشتر";
@@ -325,7 +325,7 @@
 "Share" = "اشتراک‌گذاری";
 
 /* Direct editing failure followed by the underlying error */
-"Cannot open file for direct editing: %@" = "Cannot open file for direct editing: %@";
+"Cannot open file for direct editing: %@" = "امکان باز کردن فایل برای ویرایش مستقیم وجود ندارد: %@";
 
 /* Action offered when the collaborative editor fails to load */
-"Switch to Internal Editor" = "Switch to Internal Editor";
+"Switch to Internal Editor" = "رفتن به «ویرایشگر داخلی»";

@@ -129,7 +129,7 @@
 "Notes not found" = "لا توجد أي ملاحظات";
 
 /* Shown when pull-to-refresh is used in offline mode */
-"Offline Mode is on. Turn it off in Settings to sync." = "Offline Mode is on. Turn it off in Settings to sync.";
+"Offline Mode is on. Turn it off in Settings to sync." = "وضع عدم الاتصال مفعّل. أوقفه في الإعدادات للمزامنة.";
 
 /* Button, OK */
 "OK" = "تم";
@@ -188,10 +188,10 @@
 "The server is not reachable." = "لا يمكن الوصول إلى الخادم.";
 
 /* An error message */
-"This note is read-only and cannot be deleted." = "This note is read-only and cannot be deleted.";
+"This note is read-only and cannot be deleted." = "هذه الملاحظة للقراءة فقط ولا يمكن حذفها.";
 
 /* An error message */
-"This note is read-only. Your changes were not saved." = "This note is read-only. Your changes were not saved.";
+"This note is read-only. Your changes were not saved." = "هذه الملاحظة للقراءة فقط. لم يتم حفظ تغييراتك.";
 
 /* Notes modified today */
 "Today" = "Today";
@@ -210,7 +210,7 @@
 "Uncategorized" = "غير مصنف";
 
 /* Message with Notes version, product name and version */
-"Using Notes %1$@ on %2$@ %3$@." = "Using Notes %1$@ on %2$@ %3$@.";
+"Using Notes %1$@ on %2$@ %3$@." = "استخدام Notes %1$@ على %2$@ %3$@.";
 
 /* No comment provided by engineer. */
 "Yes, please!" = "نعم، من فضلك!";
@@ -263,9 +263,9 @@
 "Scan QR Code" = "مسح رمز QR";
 "Close" = "غلق";
 "Server Address" = "عنوان الخادم";
-"The address of your Nextcloud web interface when you open it in your browser." = "The address of your Nextcloud web interface when you open it in your browser.";
-"The entered server address is invalid." = "The entered server address is invalid.";
-"Accounts from our other apps were found on this device. Would you like to add one of these?" = "Accounts from our other apps were found on this device. Would you like to add one of these?";
+"The address of your Nextcloud web interface when you open it in your browser." = "عنوان واجهة الويب الخاصة بـ Nextcloud عند فتحها في متصفحك.";
+"The entered server address is invalid." = "عنوان الخادم المُدخَل غير صالح.";
+"Accounts from our other apps were found on this device. Would you like to add one of these?" = "تم العثور على حسابات من تطبيقاتنا الأخرى على هذا الجهاز. هل تريد إضافة أحدها؟";
 "Shared Accounts" = "الحسابات المشتركة";
 
 // SettingsView
@@ -284,7 +284,7 @@
 "Privacy and Legal Policy" = "الخصوصية والسياسة القانونية";
 "Show Source Code on GitHub" = "عرض الشيفرة المصدرية على GitHub";
 "Logout" = "تسجيل الخروج";
-"Are you sure you want to log out?" = "Are you sure you want to log out?";
+"Are you sure you want to log out?" = "هل أنت متأكد من أنك تريد تسجيل الخروج؟";
 "Enter a name for the folder where notes should be saved on the server" = "أدخِل اسماً للمجلد الذي تحفظ فيه الملاحظات على الخادوم";
 "Settings" = "الإعدادات";
 
@@ -295,25 +295,25 @@
 "Your Data, Your Control" = "بياناتك تحت سيطرتك";
 
 /* Onboarding feature description. */
-"Keep your data secure and under your control." = "Keep your data secure and under your control.";
+"Keep your data secure and under your control." = "حافظ على بياناتك آمنة وتحت سيطرتك.";
 
 /* Onboarding feature title. */
 "Secure Collaboration" = "تعاون آمن";
 
 /* Onboarding feature description. */
-"Work together and exchange files securely." = "Work together and exchange files securely.";
+"Work together and exchange files securely." = "تعاون وتبادل الملفات بأمان.";
 
 /* Onboarding feature title. */
 "Always in Sync" = "متزامن دائمًا";
 
 /* Onboarding feature description. */
-"Your notes stay up to date across all your devices." = "Your notes stay up to date across all your devices.";
+"Your notes stay up to date across all your devices." = "تبقى ملاحظاتك محدّثة على جميع أجهزتك.";
 
 /* Onboarding feature title. */
 "Works Offline" = "يعمل دون اتصال";
 
 /* Onboarding feature description. */
-"Keep writing even without a connection." = "Keep writing even without a connection.";
+"Keep writing even without a connection." = "واصل الكتابة حتى بدون اتصال.";
 
 /* Accessibility label of the button with more note actions */
 "More" = "More";
@@ -325,7 +325,7 @@
 "Share" = "مشاركة";
 
 /* Direct editing failure followed by the underlying error */
-"Cannot open file for direct editing: %@" = "Cannot open file for direct editing: %@";
+"Cannot open file for direct editing: %@" = "لا يمكن فتح الملف للتحرير المباشر: %@";
 
 /* Action offered when the collaborative editor fails to load */
 "Switch to Internal Editor" = "التبديل إلى المحرر الداخلي";

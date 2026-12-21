@@ -1,5 +1,5 @@
 /* Crash report email body placeholder */
-"<Please provide as much details as possible about what you were doing when the crash occurred.>" = "<Ange så mycket information som möjligt om vad du gjorde när kraschen inträffade.>";
+"<Please provide as much details as possible about what you were doing when the crash occurred.>" = "<Ange så mycket information som möjligt om vad du gjorde när kraschen inträffade.";
 
 /* Support email body placeholder */
 "<Please state your question or problem here>" = "Ange din fråga eller ditt problem här";
@@ -129,7 +129,7 @@
 "Notes not found" = "Anteckningar hittades inte";
 
 /* Shown when pull-to-refresh is used in offline mode */
-"Offline Mode is on. Turn it off in Settings to sync." = "Offlineläget är aktiverat. Stäng av det i Inställningar för att synkronisera.";
+"Offline Mode is on. Turn it off in Settings to sync." = "Offlineläget är aktiverat. Stäng av det i inställningarna för att synkronisera.";
 
 /* Button, OK */
 "OK" = "OK";
@@ -142,7 +142,7 @@
 
 /* A message
    A message to check network connection */
-"Please check network connection and login." = "Kontrollera nätverksanslutningen och logga in igen.";
+"Please check network connection and login." = "Kontrollera nätverksanslutningen och inloggningen.";
 
 /* Notes modified in the previous thirty days */
 "Previous 30 Days" = "Föregående 30 dagar";
@@ -176,7 +176,7 @@
 "Server Reachable" = "Servern kan nås";
 
 /* Title of a menu with sharing options */
-"Share Note As" = "Dela anteckning som";
+"Share Note As" = "Dela anteckningen som";
 
 /* A message */
 "The network connection is working properly." = "Nätverksanslutningen fungerar korrekt.";
@@ -265,7 +265,7 @@
 "Server Address" = "Serveradress";
 "The address of your Nextcloud web interface when you open it in your browser." = "Adressen till Nextclouds webbgränssnitt när du öppnar det i webbläsaren.";
 "The entered server address is invalid." = "Serveradressen du angav är ogiltig.";
-"Accounts from our other apps were found on this device. Would you like to add one of these?" = "Konton från våra andra appar har hittats på den här enheten. Vill du lägga till ett av dem?";
+"Accounts from our other apps were found on this device. Would you like to add one of these?" = "Konton från våra andra appar har hittats på den här enheten. Vill du lägga till dem?";
 "Shared Accounts" = "Delade konton";
 
 // SettingsView
@@ -285,7 +285,7 @@
 "Show Source Code on GitHub" = "Visa källkod på GitHub";
 "Logout" = "Logga ut";
 "Are you sure you want to log out?" = "Är du säker på att du vill logga ut?";
-"Enter a name for the folder where notes should be saved on the server" = "Ange ett namn för mappen där anteckningar ska sparas på servern";
+"Enter a name for the folder where notes should be saved on the server" = "Ange ett namn för mappen där anteckningarna ska sparas på servern";
 "Settings" = "Inställningar";
 
 /* Onboarding title. The placeholder is the app name. */
@@ -328,4 +328,4 @@
 "Cannot open file for direct editing: %@" = "Kan inte öppna filen för direktredigering: %@";
 
 /* Action offered when the collaborative editor fails to load */
-"Switch to Internal Editor" = "Växla till intern redigerare";
+"Switch to Internal Editor" = "Växla till den interna redigeraren";
