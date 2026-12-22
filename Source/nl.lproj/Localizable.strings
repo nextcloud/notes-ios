@@ -5,7 +5,7 @@
 "<Please state your question or problem here>" = "Vermeld hier je vraag of probleem";
 
 /* An error message */
-"A server installation could not be found. Check the server address." = "Geen serverinstallatie aangetroffen. Controleer het serveradres.";
+"A server installation could not be found. Check the server address." = "Kan geen serverinstallatie vinden. Controleer het serveradres.";
 
 /* Acknowledgements */
 "Acknowledgements" = "Colofon";
@@ -39,7 +39,7 @@
 "NextcloudNotes Crash Report" = "Foutrapport van NextcloudNotes";
 
 /* No comment provided by engineer. */
-"NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?" = "NextcloudNotes crashte de vorige keer dat het werd gestart. Wil je een rapport sturen naar de ontwikkelaar?";
+"NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?" = "NextcloudNotes is de vorige keer dat het werd gestart gecrasht. Wil je een rapport naar de ontwikkelaar sturen?";
 
 /* Support email subject */
 "NextcloudNotes Support Request" = "Ondersteuningsverzoek voor NextcloudNotes";
@@ -66,25 +66,25 @@
 "Enter a name for the new category" = "Voer een naam in voor de nieuwe categorie";
 
 /* The title of an error message */
-"Error Adding Note" = "Fout bij toevoegen van notitie";
+"Error Adding Note" = "Fout bij het toevoegen van de notitie";
 
 /* The title of an error message */
-"Error Deleting Note" = "Fout bij verwijderen van notitie";
+"Error Deleting Note" = "Fout bij het verwijderen van de notitie";
 
 /* The title of an error message */
-"Error Getting Note" = "Fout bij verkrijgen van notitie";
+"Error Getting Note" = "Fout bij het ophalen van de notitie";
 
 /* The title of an error message */
-"Error Syncing Notes" = "Fout bij synchroniseren van notities";
+"Error Syncing Notes" = "Fout bij het synchroniseren van notities";
 
 /* The title of an error message */
-"Error Updating Note" = "Fout bij bijwerken van notitie";
+"Error Updating Note" = "Fout bij het bijwerken van de notitie";
 
 /* The title of an error message */
-"Error Updating Notes" = "Fout bij bijwerken van notities";
+"Error Updating Notes" = "Fout bij het bijwerken van notities";
 
 /* An error message */
-"Failed to connect to a server. Check your settings." = "Verbinding met een server is mislukt. Controleer de instellingen.";
+"Failed to connect to a server. Check your settings." = "Kan geen verbinding maken met een server. Controleer de instellingen.";
 
 /* Item to show favorite notes */
 "Favorites" = "Favorieten";
@@ -105,7 +105,7 @@
 "New note" = "Nieuwe notitie";
 
 /* No comment provided by engineer. */
-"No thanks" = "Nee bedankt";
+"No thanks" = "Nee, bedankt";
 
 /* Status information, not connected */
 "Not connected to Notes on a server" = "Niet verbonden met Notities op een server";
@@ -204,7 +204,7 @@
 "Unable to Reach Server" = "Kan server niet bereiken";
 
 /* An error message title */
-"Unauthorized" = "Ongeautoriseerd";
+"Unauthorized" = "Niet geautoriseerd";
 
 /* Text displayed for notes not assigned to a category */
 "Uncategorized" = "Zonder categorie";
@@ -216,13 +216,13 @@
 "Yes, please!" = "Ja, graag!";
 
 /* HUD subtitle when checking server capabilities */
-"Checking server capabilities" = "Controle van servermogelijkheden";
+"Checking server capabilities" = "Servermogelijkheden controleren";
 
 /* HUD subtitle when checking server settings */
-"Checking server settings" = "Controle van serverinstellingen";
+"Checking server settings" = "Serverinstellingen controleren";
 
 /* HUD subtitle when checking server status */
-"Checking server status" = "Controle van de serverstatus";
+"Checking server status" = "Serverstatus controleren";
 
 /* No comment provided by engineer. */
 "Connection error" = "Verbindingsfout";
