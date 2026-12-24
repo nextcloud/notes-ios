@@ -9,12 +9,12 @@
 
 "Acknowledgements" = "Aintzatespenak";
 
-"Advanced Settings" = "Advanced settings";
+"Advanced Settings" = "Ezarpen aurreratuak";
 
-"Caution: Turning the switch on will remove all notes locally. Unsynced changes will be lost. Use only if you are experiencing problems." = "Caution: Turning the switch on will remove all notes locally. Unsynced changes will be lost. Use only if you are experiencing problems.";
+"Caution: Turning the switch on will remove all notes locally. Unsynced changes will be lost. Use only if you are experiencing problems." = "Kontuz: etengailua aktibatzean, ohar guztiak lokalki kenduko dira. Sinkronizatu gabeko aldaketak galdu egingo dira. Erabili arazoak badituzu soilik.";
 
-"Reset local notes database" = "Reset local notes database";
+"Reset local notes database" = "Berrezarri oharren datu-base lokala";
 
-"Third-party licenses" = "Third-party licenses";
+"Third-party licenses" = "Hirugarrenen lizentziak";
 
 "Version" = "Bertsioa";

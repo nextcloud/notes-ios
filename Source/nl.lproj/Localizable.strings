@@ -207,7 +207,7 @@
 "Unauthorized" = "Niet geautoriseerd";
 
 /* Text displayed for notes not assigned to a category */
-"Uncategorized" = "Zonder categorie";
+"Uncategorized" = "Niet gecategoriseerd";
 
 /* Message with Notes version, product name and version */
 "Using Notes %1$@ on %2$@ %3$@." = "Je gebruikt Notities %1$@ op %2$@ %3$@.";

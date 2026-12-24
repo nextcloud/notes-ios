@@ -1,17 +1,17 @@
 /* Crash report email body placeholder */
-"<Please provide as much details as possible about what you were doing when the crash occurred.>" = "<Please provide as much details as possible about what you were doing when the crash occurred.>";
+"<Please provide as much details as possible about what you were doing when the crash occurred.>" = "<Proporcioneu tants detalls com pugueu sobre què fèieu quan es va produir la fallada.>";
 
 /* Support email body placeholder */
-"<Please state your question or problem here>" = "Please state your question or problem here";
+"<Please state your question or problem here>" = "Indiqueu aquí la vostra pregunta o problema";
 
 /* An error message */
-"A server installation could not be found. Check the server address." = "A server installation could not be found. Check the server address.";
+"A server installation could not be found. Check the server address." = "No s'ha trobat cap instal·lació del servidor. Comproveu l'adreça del servidor.";
 
 /* Acknowledgements */
 "Acknowledgements" = "Agraïments";
 
 /* Title of alert for adding a category */
-"Add Category" = "Add category";
+"Add Category" = "Afegeix una categoria";
 
 /* Item to show all notes */
 "All" = "Totes";
@@ -27,34 +27,34 @@
 "Category" = "Categoria";
 
 /* Action to change category of a note */
-"Category…" = "Category…";
+"Category…" = "Categoria…";
 
 /* Action to change category of a note */
-"Change Category…" = "Change category…";
+"Change Category…" = "Canvia la categoria…";
 
 /* An error message */
-"Check username and password." = "Check username and password.";
+"Check username and password." = "Comproveu el nom d'usuari i la contrasenya.";
 
 /* Crash report email subject */
-"NextcloudNotes Crash Report" = "NextcloudNotes Crash Report";
+"NextcloudNotes Crash Report" = "Informe de fallada del NextcloudNotes";
 
 /* No comment provided by engineer. */
-"NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?" = "NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?";
+"NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?" = "El NextcloudNotes va fallar l'última vegada que es va iniciar. Voleu enviar un informe al desenvolupador?";
 
 /* Support email subject */
-"NextcloudNotes Support Request" = "NextcloudNotes Support Request";
+"NextcloudNotes Support Request" = "Sol·licitud d'assistència del NextcloudNotes";
 
 /* A button title */
 "Connect" = "Connectar";
 
 /* Status information, connected */
-"Connected to Notes on the server" = "Connected to Notes on the server";
+"Connected to Notes on the server" = "Connectat a Notes al servidor";
 
 /* An error message title */
-"Connection failure" = "Connection failure";
+"Connection failure" = "Error de connexió";
 
 /* Alert view title */
-"Crash Detected" = "Crash detected";
+"Crash Detected" = "S'ha detectat una fallada";
 
 /* Action to delete a note */
 "Delete" = "Elimina";
@@ -63,28 +63,28 @@
 "Delete Note" = "Suprimeix la nota";
 
 /* Prompt on alert for adding a category */
-"Enter a name for the new category" = "Enter a name for the new category";
+"Enter a name for the new category" = "Introduïu un nom per a la categoria nova";
 
 /* The title of an error message */
-"Error Adding Note" = "Error adding note";
+"Error Adding Note" = "S'ha produït un error en afegir la nota";
 
 /* The title of an error message */
-"Error Deleting Note" = "Error deleting note";
+"Error Deleting Note" = "S'ha produït un error en suprimir la nota";
 
 /* The title of an error message */
-"Error Getting Note" = "Error getting note";
+"Error Getting Note" = "S'ha produït un error en obtenir la nota";
 
 /* The title of an error message */
-"Error Syncing Notes" = "Error syncing notes";
+"Error Syncing Notes" = "S'ha produït un error en sincronitzar les notes";
 
 /* The title of an error message */
-"Error Updating Note" = "Error updating note";
+"Error Updating Note" = "S'ha produït un error en actualitzar la nota";
 
 /* The title of an error message */
-"Error Updating Notes" = "Error updating notes";
+"Error Updating Notes" = "S'ha produït un error en actualitzar les notes";
 
 /* An error message */
-"Failed to connect to a server. Check your settings." = "Failed to connect to a server. Check your settings.";
+"Failed to connect to a server. Check your settings." = "No s'ha pogut connectar a cap servidor. Comproveu els paràmetres.";
 
 /* Item to show favorite notes */
 "Favorites" = "Preferits";
@@ -93,10 +93,10 @@
 "HTML" = "HTML";
 
 /* A status label indicating that the user is logged in */
-"Logged In" = "Logged in";
+"Logged In" = "Sessió iniciada";
 
 /* Header title, main */
-"MAIN" = "MAIN";
+"MAIN" = "PRINCIPAL";
 
 /* A menu option for sharing in markdown format */
 "Markdown" = "Markdown";
@@ -105,31 +105,31 @@
 "New note" = "Nota nova";
 
 /* No comment provided by engineer. */
-"No thanks" = "No thanks";
+"No thanks" = "No, gràcies";
 
 /* Status information, not connected */
-"Not connected to Notes on a server" = "Not connected to Notes on a server";
+"Not connected to Notes on a server" = "Sense connexió a Notes en cap servidor";
 
 /* A status label indicating that the user is not logged in */
-"Not Logged In" = "Not logged in";
+"Not Logged In" = "Sessió no iniciada";
 
 /* Message about not being logged in */
-"Not logged in" = "Not logged in";
+"Not logged in" = "No heu iniciat la sessió";
 
 /* Title of the hint shown when pull-to-refresh cannot sync */
-"Not Synchronized" = "Not Synchronized";
+"Not Synchronized" = "Sense sincronitzar";
 
 /* Title of alert to change title */
-"Note Title" = "Note title";
+"Note Title" = "Títol de la nota";
 
 /* An error message */
-"Notes could not be found on your server. Make sure it is installed and enabled" = "Notes could not be found on your server. Make sure it is installed and enabled";
+"Notes could not be found on your server. Make sure it is installed and enabled" = "No s'ha trobat l'aplicació Notes al servidor. Assegureu-vos que estigui instal·lada i habilitada";
 
 /* An error message title */
-"Notes not found" = "Notes not found";
+"Notes not found" = "No s'ha trobat Notes";
 
 /* Shown when pull-to-refresh is used in offline mode */
-"Offline Mode is on. Turn it off in Settings to sync." = "Offline Mode is on. Turn it off in Settings to sync.";
+"Offline Mode is on. Turn it off in Settings to sync." = "El mode fora de línia està activat. Desactiveu-lo a Paràmetres per sincronitzar.";
 
 /* Button, OK */
 "OK" = "OK";
@@ -142,87 +142,87 @@
 
 /* A message
    A message to check network connection */
-"Please check network connection and login." = "Please check network connection and login.";
+"Please check network connection and login." = "Comproveu la connexió de xarxa i l'inici de sessió.";
 
 /* Notes modified in the previous thirty days */
-"Previous 30 Days" = "Previous 30 Days";
+"Previous 30 Days" = "Últims 30 dies";
 
 /* Notes modified in the previous seven days */
-"Previous 7 Days" = "Previous 7 Days";
+"Previous 7 Days" = "Últims 7 dies";
 
 /* A button title */
-"Reconnect" = "Reconnect";
+"Reconnect" = "Torna a connectar";
 
 /* Action to change title of a note
    Caption of Rename button */
 "Rename" = "Canvia el nom";
 
 /* Message of alert to change title */
-"Rename the note" = "Rename the note";
+"Rename the note" = "Canvieu el nom de la nota";
 
 /* Action to change title of a note */
-"Rename…" = "Rename…";
+"Rename…" = "Canvia el nom…";
 
 /* A menu option for sharing in rich text format */
 "Rich Text" = "Text enriquit";
 
 /* Alert title for selecting server brand */
-"Server" = "Server";
+"Server" = "Servidor";
 
 /* An error message title */
 "Server not found" = "No s'ha trobat el servidor";
 
 /* A message title */
-"Server Reachable" = "Server reachable";
+"Server Reachable" = "El servidor és accessible";
 
 /* Title of a menu with sharing options */
-"Share Note As" = "Share note as";
+"Share Note As" = "Comparteix la nota com a";
 
 /* A message */
-"The network connection is working properly." = "The network connection is working properly.";
+"The network connection is working properly." = "La connexió de xarxa funciona correctament.";
 
 /* An error message */
-"The note does not exist" = "The note does not exist";
+"The note does not exist" = "La nota no existeix";
 
 /* Shown when pull-to-refresh is used without a connection to the server */
-"The server is not reachable." = "The server is not reachable.";
+"The server is not reachable." = "No es pot accedir al servidor.";
 
 /* An error message */
-"This note is read-only and cannot be deleted." = "This note is read-only and cannot be deleted.";
+"This note is read-only and cannot be deleted." = "Aquesta nota és només de lectura i no es pot suprimir.";
 
 /* An error message */
-"This note is read-only. Your changes were not saved." = "This note is read-only. Your changes were not saved.";
+"This note is read-only. Your changes were not saved." = "Aquesta nota és només de lectura. Els canvis no s'han desat.";
 
 /* Notes modified today */
 "Today" = "Today";
 
 /* Alert message for selecting server brand */
-"Unable to automatically detect type of server.\nPlease select:" = "Unable to automatically detect type of server.\nPlease select:";
+"Unable to automatically detect type of server.\nPlease select:" = "No s'ha pogut detectar automàticament el tipus de servidor.\nSeleccioneu-lo:";
 
 /* A message title
    The title of an error message */
-"Unable to Reach Server" = "Unable to reach server";
+"Unable to Reach Server" = "No s'ha pogut accedir al servidor";
 
 /* An error message title */
-"Unauthorized" = "Unauthorized";
+"Unauthorized" = "Sense autorització";
 
 /* Text displayed for notes not assigned to a category */
-"Uncategorized" = "Uncategorized";
+"Uncategorized" = "Sense categoria";
 
 /* Message with Notes version, product name and version */
-"Using Notes %1$@ on %2$@ %3$@." = "Using Notes %1$@ on %2$@ %3$@.";
+"Using Notes %1$@ on %2$@ %3$@." = "S'utilitza Notes %1$@ a %2$@ %3$@.";
 
 /* No comment provided by engineer. */
-"Yes, please!" = "Yes, please!";
+"Yes, please!" = "Sí!";
 
 /* HUD subtitle when checking server capabilities */
-"Checking server capabilities" = "Checking server capabilities";
+"Checking server capabilities" = "S'estan comprovant les capacitats del servidor";
 
 /* HUD subtitle when checking server settings */
-"Checking server settings" = "Checking server settings";
+"Checking server settings" = "S'estan comprovant els paràmetres del servidor";
 
 /* HUD subtitle when checking server status */
-"Checking server status" = "Checking server status";
+"Checking server status" = "S'està comprovant l'estat del servidor";
 
 /* No comment provided by engineer. */
 "Connection error" = "Error de connexió";
@@ -249,83 +249,83 @@
 "The certificate for this server is invalid" = "El certificat d’aquest servidor no és vàlid";
 
 /* No comment provided by engineer. */
-"View Certificate" = "View certificate";
+"View Certificate" = "Mostra el certificat";
 
 /* No comment provided by engineer. */
 "Yes" = "Sí";
 
 // NEXTCLOUD
-"Select the account to add"   = "Select the account to add";
+"Select the account to add"   = "Seleccioneu el compte que voleu afegir";
 
 "Notes" = "Notes";
 
 "Cancel" = "Cancel•la";
-"Scan QR Code" = "Scan QR Code";
-"Close" = "Close";
-"Server Address" = "Server Address";
-"The address of your Nextcloud web interface when you open it in your browser." = "The address of your Nextcloud web interface when you open it in your browser.";
-"The entered server address is invalid." = "The entered server address is invalid.";
-"Accounts from our other apps were found on this device. Would you like to add one of these?" = "Accounts from our other apps were found on this device. Would you like to add one of these?";
-"Shared Accounts" = "Shared Accounts";
+"Scan QR Code" = "Escaneja un codi QR";
+"Close" = "Tanca";
+"Server Address" = "Adreça del servidor";
+"The address of your Nextcloud web interface when you open it in your browser." = "L'adreça de la interfície web del vostre Nextcloud quan l'obriu al navegador.";
+"The entered server address is invalid." = "L'adreça del servidor introduïda no és vàlida.";
+"Accounts from our other apps were found on this device. Would you like to add one of these?" = "S'han trobat en aquest dispositiu comptes de les nostres altres aplicacions. En voleu afegir algun?";
+"Shared Accounts" = "Comptes compartits";
 
 // SettingsView
 "Account" = "Compte";
 "Log Out" = "Tanca la sessió";
-"Synchronization" = "Synchronization";
-"Synchronize on Start" = "Synchronize on Start";
+"Synchronization" = "Sincronització";
+"Synchronize on Start" = "Sincronitza en iniciar";
 "Offline Mode" = "Mode fora de línia";
-"Server Settings" = "Server Settings";
-"Notes Path" = "Notes Path";
-"Internal Editor" = "Internal Editor";
+"Server Settings" = "Paràmetres del servidor";
+"Notes Path" = "Camí de les notes";
+"Internal Editor" = "Editor intern";
 "File Extension" = "Extensió de fitxer";
-"About This App" = "About This App";
+"About This App" = "Quant a aquesta aplicació";
 "Client Version" = "Versió del client";
 "Server Version" = "Versió del servidor";
 "Privacy and Legal Policy" = "Privadesa i avís legal";
-"Show Source Code on GitHub" = "Show Source Code on GitHub";
-"Logout" = "Logout";
-"Are you sure you want to log out?" = "Are you sure you want to log out?";
-"Enter a name for the folder where notes should be saved on the server" = "Enter a name for the folder where notes should be saved on the server";
+"Show Source Code on GitHub" = "Mostra el codi font al GitHub";
+"Logout" = "Tanca la sessió";
+"Are you sure you want to log out?" = "Voleu tancar la sessió?";
+"Enter a name for the folder where notes should be saved on the server" = "Introduïu un nom per a la carpeta del servidor on s'han de desar les notes";
 "Settings" = "Paràmetres";
 
 /* Onboarding title. The placeholder is the app name. */
-"Welcome to %@" = "Welcome to %@";
+"Welcome to %@" = "Us donem la benvinguda a %@";
 
 /* Onboarding feature title. */
-"Your Data, Your Control" = "Your Data, Your Control";
+"Your Data, Your Control" = "Les vostres dades, sota el vostre control";
 
 /* Onboarding feature description. */
-"Keep your data secure and under your control." = "Keep your data secure and under your control.";
+"Keep your data secure and under your control." = "Manteniu les dades segures i sota el vostre control.";
 
 /* Onboarding feature title. */
-"Secure Collaboration" = "Secure Collaboration";
+"Secure Collaboration" = "Col·laboració segura";
 
 /* Onboarding feature description. */
-"Work together and exchange files securely." = "Work together and exchange files securely.";
+"Work together and exchange files securely." = "Treballeu en equip i intercanvieu fitxers de manera segura.";
 
 /* Onboarding feature title. */
-"Always in Sync" = "Always in Sync";
+"Always in Sync" = "Sempre sincronitzat";
 
 /* Onboarding feature description. */
-"Your notes stay up to date across all your devices." = "Your notes stay up to date across all your devices.";
+"Your notes stay up to date across all your devices." = "Les vostres notes estan actualitzades a tots els dispositius.";
 
 /* Onboarding feature title. */
-"Works Offline" = "Works Offline";
+"Works Offline" = "Funciona fora de línia";
 
 /* Onboarding feature description. */
-"Keep writing even without a connection." = "Keep writing even without a connection.";
+"Keep writing even without a connection." = "Continueu escrivint fins i tot sense connexió.";
 
 /* Accessibility label of the button with more note actions */
 "More" = "More";
 
 /* Action to preview a note */
-"Preview" = "Preview";
+"Preview" = "Previsualitza";
 
 /* Action to share a note */
 "Share" = "Comparteix";
 
 /* Direct editing failure followed by the underlying error */
-"Cannot open file for direct editing: %@" = "Cannot open file for direct editing: %@";
+"Cannot open file for direct editing: %@" = "No es pot obrir el fitxer per editar-lo directament: %@";
 
 /* Action offered when the collaborative editor fails to load */
-"Switch to Internal Editor" = "Switch to Internal Editor";
+"Switch to Internal Editor" = "Canvia a l'editor intern";
