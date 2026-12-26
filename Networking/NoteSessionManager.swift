@@ -1,6 +1,7 @@
 // SPDX-FileCopyrightText: 2020 Peter Hedlund
 // SPDX-License-Identifier: BSD-2-Clause
 
+import CoreData
 import Foundation
 import NextcloudKit
 import os
@@ -59,6 +60,22 @@ private struct EditableFields: Equatable {
         content = note.content
         category = note.category
         favorite = note.favorite
+    }
+}
+
+private struct LocalNoteVersion: Equatable {
+    let objectID: NSManagedObjectID
+    let editableFields: EditableFields
+    let etag: String
+    let modified: TimeInterval
+    let hasPendingChanges: Bool
+
+    init(_ note: Note) {
+        objectID = note.objectID
+        editableFields = EditableFields(note)
+        etag = note.etag
+        modified = note.modified
+        hasPendingChanges = note.hasPendingChanges
     }
 }
 
@@ -129,8 +146,24 @@ final class NoteSessionManager {
         NoteSessionManager.showBanner(for: message)
     }
 
-    private var notesBeingAdded = Set<String>()
+    private var pendingAdditions: [String: Task<Result<NSManagedObjectID?, NoteError>, Never>] = [:]
     private var runningSync: Task<Void, Never>?
+    private var pendingUpdates: [NSManagedObjectID: (id: UUID, task: Task<Result<Void, NoteError>, Never>)] = [:]
+    private(set) var accountSession = UUID()
+
+    func invalidateAccountSession() {
+        accountSession = UUID()
+        runningSync?.cancel()
+        runningSync = nil
+        for update in pendingUpdates.values {
+            update.task.cancel()
+        }
+        pendingUpdates.removeAll()
+        for addition in pendingAdditions.values {
+            addition.cancel()
+        }
+        pendingAdditions.removeAll()
+    }
 
     private let session: URLSession
     private let retryDelay: Duration
@@ -175,7 +208,9 @@ final class NoteSessionManager {
             return
         }
 
+        let accountSession = self.accountSession
         let (_, result) = await NextcloudKit.shared.getServerStatusAsync(serverUrl: serverUrl)
+        guard accountSession == self.accountSession else { return }
 
         switch result {
             case let .success(info):
@@ -192,7 +227,11 @@ final class NoteSessionManager {
     func settings() async {
         logger.debug("Fetching notes user settings from server...")
 
-        switch await performDecodable(Router.settings, of: SettingsStruct.self) {
+        let accountSession = self.accountSession
+        let response = await performDecodable(Router.settings, of: SettingsStruct.self)
+        guard accountSession == self.accountSession else { return }
+
+        switch response {
             case let .success(result):
                 logger.debug("Successfully received settings from the server (notes path: \"\(result.notesPath)\", file suffix: \"\(result.fileSuffix)\").")
 
@@ -222,7 +261,11 @@ final class NoteSessionManager {
 
         let router = Router.updateSettings(notesPath: Store.shared.notesPath, fileSuffix: Store.shared.fileExtension.suffix)
 
-        switch await perform(router) {
+        let accountSession = self.accountSession
+        let response = await perform(router)
+        guard accountSession == self.accountSession else { return }
+
+        switch response {
             case .success:
                 logger.debug("Successfully updated notes user settings on server.")
             case let .failure(error):
@@ -261,10 +304,14 @@ final class NoteSessionManager {
 
         logger.notice("Synchronizing...")
 
+        let accountSession = self.accountSession
         let task = Task {
             await pushLocalDeletions()
+            guard !Task.isCancelled else { return }
             await pushLocalAdditions()
+            guard !Task.isCancelled else { return }
             await pushLocalUpdates()
+            guard !Task.isCancelled else { return }
             await pullRemoteChanges()
         }
 
@@ -276,13 +323,16 @@ final class NoteSessionManager {
             task.cancel()
         }
 
-        runningSync = nil
+        if accountSession == self.accountSession {
+            runningSync = nil
+        }
     }
 
     // Each push re-checks its row: earlier awaits may have uploaded, deleted or detached it.
 
     private func pushLocalDeletions() async {
         for note in Note.notes(property: "deleteNeeded") ?? [] {
+            guard !Task.isCancelled else { return }
             guard note.managedObjectContext != nil, note.deleteNeeded else { continue }
 
             await delete(note: note)
@@ -291,6 +341,7 @@ final class NoteSessionManager {
 
     private func pushLocalAdditions() async {
         for note in Note.notes(property: "addNeeded") ?? [] {
+            guard !Task.isCancelled else { return }
             guard note.managedObjectContext != nil, note.addNeeded else { continue }
 
             _ = await addToServer(note: note)
@@ -299,6 +350,7 @@ final class NoteSessionManager {
 
     private func pushLocalUpdates() async {
         for note in Note.notes(property: "updateNeeded") ?? [] {
+            guard !Task.isCancelled else { return }
             guard note.managedObjectContext != nil, note.updateNeeded, !note.addNeeded else { continue }
 
             await update(note: note)
@@ -306,12 +358,13 @@ final class NoteSessionManager {
     }
 
     private func pullRemoteChanges(recoveringFromStaleCache: Bool = false) async {
-        // Local operations can finish while the list is in flight, so the response may only remove or
-        // re-insert notes the database already knew, unchanged, when the request was sent.
-        let knownBeforeRequest = Note.syncedIds()
-        let unchangedBeforeRequest = Note.syncedIds(excludingPendingChanges: true)
+        // A response can only change an existing row if it still matches the version present at request time.
+        let accountSession = self.accountSession
+        let before = syncedNoteVersions()
+        let response = await perform(Router.allNotes, retryLimit: 2)
+        guard accountSession == self.accountSession else { return }
 
-        switch await perform(Router.allNotes, retryLimit: 2) {
+        switch response {
             case let .success(result):
                 guard let json = try? JSONSerialization.jsonObject(with: result.data, options: .allowFragments),
                       let jsonArray = json as? Array<[String: Any]> else {
@@ -319,15 +372,14 @@ final class NoteSessionManager {
                     return
                 }
 
-                storeValidators(from: result.response)
+                let after = syncedNoteVersions()
 
                 // A pruned stub for a note missing locally means the validators got ahead of
                 // the local database: drop them and fetch the full list once.
                 if !recoveringFromStaleCache {
-                    let localIds = Note.syncedIds()
                     let prunedIds = jsonArray.filter({ $0.keys.count == 1 }).compactMap({ $0["id"] as? Int64 })
 
-                    if prunedIds.contains(where: { !localIds.contains($0) }) {
+                    if prunedIds.contains(where: { after[$0] == nil }) {
                         logger.notice("Server pruned notes that do not exist locally, refetching the full list...")
 
                         KeychainHelper.eTag = ""
@@ -338,22 +390,32 @@ final class NoteSessionManager {
                     }
                 }
 
+                let stableIds: Set<Int64> = Set(before.compactMap { id, version in
+                    version == after[id] ? id : nil
+                })
+                // Retry with a full list when a local change made the response stale.
+                if stableIds.count == before.count && before.count == after.count {
+                    storeValidators(from: result.response)
+                } else {
+                    KeychainHelper.eTag = ""
+                    KeychainHelper.lastModified = 0
+                }
+
                 // Rows with unpushed changes survive a remote deletion: their next push re-creates them.
                 if let serverIds = jsonArray.map({ $0["id"] }) as? [Int64] {
-                    let deletedOnServer = unchangedBeforeRequest
-                        .intersection(Note.syncedIds(excludingPendingChanges: true))
+                    let deletedOnServer = stableIds
                         .subtracting(serverIds)
+                        .filter { before[$0]?.hasPendingChanges == false }
 
                     if !deletedOnServer.isEmpty {
                         Note.delete(ids: Array(deletedOnServer))
                     }
                 }
 
-                let localIds = Note.syncedIds()
                 let remoteNotes = jsonArray
                     .filter({ $0.keys.count > 1 })
                     .map { NoteStruct(dictionary: $0) }
-                    .filter { localIds.contains($0.id) || !knownBeforeRequest.contains($0.id) }
+                    .filter { stableIds.contains($0.id) || (before[$0.id] == nil && after[$0.id] == nil) }
 
                 if !remoteNotes.isEmpty {
                     Note.merge(remote: remoteNotes)
@@ -367,6 +429,12 @@ final class NoteSessionManager {
                                                body: body)
                     showErrorMessage(message: message)
                 }
+        }
+    }
+
+    private func syncedNoteVersions() -> [Int64: LocalNoteVersion] {
+        Note.syncedNotes().reduce(into: [:]) { versions, note in
+            versions[note.id] = LocalNoteVersion(note)
         }
     }
 
@@ -404,6 +472,10 @@ final class NoteSessionManager {
 
         switch await addToServer(note: note) {
             case let .success(newNote):
+                if let newNote, newNote.updateNeeded,
+                   case let .failure(error) = await updateOnServer(newNote) {
+                    showErrorMessage(message: error.message)
+                }
                 return newNote
             case let .failure(error):
                 showErrorMessage(message: error.message)
@@ -415,15 +487,38 @@ final class NoteSessionManager {
         let guid = note.guid ?? UUID().uuidString
         note.guid = guid
 
-        // Several paths can upload the same pending note; only one request may be in flight for it.
-        guard notesBeingAdded.insert(guid).inserted else {
-            return .success(note)
+        let accountSession = self.accountSession
+        let result: Result<NSManagedObjectID?, NoteError>
+
+        // Opening the server editor needs the file ID, including when sync started the upload.
+        if let pending = pendingAdditions[guid] {
+            result = await pending.value
+        } else {
+            let task = Task { () -> Result<NSManagedObjectID?, NoteError> in
+                guard self.accountSession == accountSession,
+                      note.managedObjectContext != nil, !note.isDeleted else { return .success(nil) }
+
+                guard note.addNeeded else { return .success(note.objectID) }
+                return await sendAddition(note)
+            }
+            pendingAdditions[guid] = task
+            result = await task.value
+            if accountSession == self.accountSession {
+                pendingAdditions[guid] = nil
+            }
         }
 
-        defer {
-            notesBeingAdded.remove(guid)
+        guard accountSession == self.accountSession else { return .success(nil) }
+        return result.map { objectID in
+            guard let objectID,
+                  let saved = try? NotesData.mainThreadContext.existingObject(with: objectID) as? Note,
+                  !saved.isDeleted else { return nil }
+            return saved
         }
+    }
 
+    private func sendAddition(_ note: Note) async -> Result<NSManagedObjectID?, NoteError> {
+        let accountSession = self.accountSession
         let sent = EditableFields(note)
         let parameters: Parameters = ["title": note.title as Any,
                                       "content": note.content as Any,
@@ -432,7 +527,10 @@ final class NoteSessionManager {
                                       "favorite": note.favorite]
         let router = Router.createNote(parameters: parameters)
 
-        switch await performDecodable(router, of: NoteStruct.self, retryLimit: 2) {
+        let response = await performDecodable(router, of: NoteStruct.self, retryLimit: 2)
+        guard accountSession == self.accountSession else { return .success(nil) }
+
+        switch response {
             case let .success(remote):
                 // Deleted locally while the upload was in flight: remove the server copy as well.
                 guard note.managedObjectContext != nil else {
@@ -458,13 +556,7 @@ final class NoteSessionManager {
                     note.updateNeeded = false
                 }
 
-                let saved = Note.update(note: note)
-
-                if editedMeanwhile, case let .failure(error) = await updateOnServer(note) {
-                    showErrorMessage(message: error.message)
-                }
-
-                return .success(saved)
+                return .success(Note.update(note: note)?.objectID)
             case let .failure(error):
                 let message = ErrorMessage(title: NSLocalizedString("Error Adding Note", comment: "The title of an error message"),
                                            body: error.localizedDescription)
@@ -481,8 +573,14 @@ final class NoteSessionManager {
         let router = Router.getNote(id: Int(note.id), etag: note.etag)
         let validStatusCodes = KeychainHelper.notesApiVersion == Router.defaultApiVersion ? 200..<300 : 200..<201
 
-        switch await performDecodable(router, of: NoteStruct.self, validStatusCodes: validStatusCodes) {
+        let accountSession = self.accountSession
+        let localVersion = Note.note(id: note.id).map(LocalNoteVersion.init)
+        let response = await performDecodable(router, of: NoteStruct.self, validStatusCodes: validStatusCodes)
+        guard accountSession == self.accountSession else { return }
+
+        switch response {
             case let .success(remote):
+                guard localVersion == Note.note(id: remote.id).map(LocalNoteVersion.init) else { return }
                 Note.merge(remote: [remote])
             case let .failure(error):
                 switch error.statusCode {
@@ -518,12 +616,40 @@ final class NoteSessionManager {
             return
         }
 
-        if case let .failure(error) = await updateOnServer(incoming, updateModified: updateModified) {
+        Note.update(notes: [incoming])
+        guard let pending = managedNote(for: incoming) else { return }
+
+        if case let .failure(error) = await updateOnServer(pending, updateModified: updateModified) {
             showErrorMessage(message: error.message)
         }
     }
 
-    private func updateOnServer(_ note: NoteProtocol, updateModified: Bool = true) async -> Result<Void, NoteError> {
+    private func updateOnServer(_ note: Note, updateModified: Bool = true) async -> Result<Void, NoteError> {
+        let objectID = note.objectID
+        let previous = pendingUpdates[objectID]?.task
+        let id = UUID()
+        let accountSession = self.accountSession
+        let task = Task { () -> Result<Void, NoteError> in
+            _ = await previous?.value
+            guard !Task.isCancelled, accountSession == self.accountSession,
+                  note.managedObjectContext != nil, !note.isDeleted,
+                  note.updateNeeded, !note.addNeeded, !note.deleteNeeded else { return .success(()) }
+
+            return await sendUpdate(note, updateModified: updateModified)
+        }
+        pendingUpdates[objectID] = (id, task)
+        let result = await withTaskCancellationHandler {
+            await task.value
+        } onCancel: {
+            task.cancel()
+        }
+        if pendingUpdates[objectID]?.id == id {
+            pendingUpdates[objectID] = nil
+        }
+        return result
+    }
+
+    private func sendUpdate(_ note: Note, updateModified: Bool) async -> Result<Void, NoteError> {
         let parameters: Parameters
 
         if note.readOnly || note.error {
@@ -544,7 +670,12 @@ final class NoteSessionManager {
         let sentId = note.id
         let router = Router.updateNote(id: Int(note.id), parameters: parameters)
 
-        switch await performDecodable(router, of: NoteStruct.self, retryLimit: 2) {
+        let accountSession = self.accountSession
+        let response = await performDecodable(router, of: NoteStruct.self, retryLimit: 2)
+        guard accountSession == self.accountSession,
+              note.managedObjectContext != nil, !note.isDeleted, !note.deleteNeeded else { return .success(()) }
+
+        switch response {
             case let .success(remote):
                 // A newer local edit made while this request was in flight stays pending instead of being reverted.
                 guard EditableFields(note) == sent else {
@@ -558,6 +689,7 @@ final class NoteSessionManager {
 
                 switch error.statusCode {
                     case 403:
+                        guard EditableFields(note) == sent else { return .success(()) }
                         // Read-only on the server: drop the rejected change and restore the server copy.
                         if let rejected = managedNote(for: note) {
                             rejected.updateNeeded = false
@@ -609,7 +741,11 @@ final class NoteSessionManager {
     private func deleteOnServer(_ note: NoteProtocol) async -> Result<Void, NoteError> {
         let router = Router.deleteNote(id: Int(note.id))
 
-        switch await perform(router, requireJSONContentType: false, retryLimit: 2) {
+        let accountSession = self.accountSession
+        let response = await perform(router, requireJSONContentType: false, retryLimit: 2)
+        guard accountSession == self.accountSession else { return .success(()) }
+
+        switch response {
             case .success:
                 Note.delete(note: note)
                 return .success(())
@@ -658,7 +794,9 @@ final class NoteSessionManager {
         }
 
         Note.update(notes: [orphan])
-        await add(note: orphan)
+        if case let .failure(error) = await addToServer(note: orphan) {
+            showErrorMessage(message: error.message)
+        }
     }
 
     private func managedNote(for note: NoteProtocol) -> Note? {
@@ -684,17 +822,17 @@ final class NoteSessionManager {
                          validStatusCodes: Range<Int> = 200..<300,
                          requireJSONContentType: Bool = true,
                          retryLimit: Int = 0) async -> Result<HTTPResult, RequestError> {
+        let request: URLRequest
+        do {
+            request = try router.asURLRequest()
+        } catch {
+            return .failure(.transport(error))
+        }
+
+        let accountSession = self.accountSession
         var attempt = 0
 
-        while true {
-            let request: URLRequest
-
-            do {
-                request = try router.asURLRequest()
-            } catch {
-                return .failure(.transport(error))
-            }
-
+        while accountSession == self.accountSession && !Task.isCancelled {
             let data: Data
             let response: URLResponse
 
@@ -734,6 +872,8 @@ final class NoteSessionManager {
 
             return .success(result)
         }
+
+        return .failure(.transport(URLError(.cancelled)))
     }
 
     private func performDecodable<T: Decodable>(_ router: Router,
