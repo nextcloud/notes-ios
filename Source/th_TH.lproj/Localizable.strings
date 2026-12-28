@@ -1,331 +1,331 @@
 /* Crash report email body placeholder */
-"<Please provide as much details as possible about what you were doing when the crash occurred.>" = "<Please provide as much details as possible about what you were doing when the crash occurred.>";
+"<Please provide as much details as possible about what you were doing when the crash occurred.>" = "<โปรดให้รายละเอียดให้มากที่สุดเกี่ยวกับสิ่งที่คุณกำลังทำเมื่อเกิดการขัดข้อง>";
 
 /* Support email body placeholder */
-"<Please state your question or problem here>" = "Please state your question or problem here";
+"<Please state your question or problem here>" = "โปรดระบุคำถามหรือปัญหาของคุณที่นี่";
 
 /* An error message */
-"A server installation could not be found. Check the server address." = "A server installation could not be found. Check the server address.";
+"A server installation could not be found. Check the server address." = "ไม่พบการติดตั้งเซิร์ฟเวอร์ โปรดตรวจสอบที่อยู่เซิร์ฟเวอร์";
 
 /* Acknowledgements */
-"Acknowledgements" = "การแสดงความขอบคุณ";
+"Acknowledgements" = "กิตติกรรมประกาศ";
 
 /* Title of alert for adding a category */
-"Add Category" = "Add category";
+"Add Category" = "เพิ่มหมวดหมู่";
 
 /* Item to show all notes */
-"All" = "All";
+"All" = "ทั้งหมด";
 
 /* A menu action
    A menu option for cancelling */
-"Cancel" = "Cancel";
+"Cancel" = "ยกเลิก";
 
 /* Header title, categories */
-"CATEGORIES" = "CATEGORIES";
+"CATEGORIES" = "หมวดหมู่";
 
 /* 'Category' menu item */
-"Category" = "Category";
+"Category" = "หมวดหมู่";
 
 /* Action to change category of a note */
-"Category…" = "Category…";
+"Category…" = "หมวดหมู่…";
 
 /* Action to change category of a note */
-"Change Category…" = "Change category…";
+"Change Category…" = "เปลี่ยนหมวดหมู่…";
 
 /* An error message */
-"Check username and password." = "Check username and password.";
+"Check username and password." = "ตรวจสอบชื่อผู้ใช้และรหัสผ่าน";
 
 /* Crash report email subject */
-"NextcloudNotes Crash Report" = "NextcloudNotes Crash Report";
+"NextcloudNotes Crash Report" = "รายงานข้อขัดข้องของ NextcloudNotes";
 
 /* No comment provided by engineer. */
-"NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?" = "NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?";
+"NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?" = "NextcloudNotes ขัดข้องในการเปิดครั้งล่าสุด คุณต้องการส่งรายงานไปยังนักพัฒนาหรือไม่";
 
 /* Support email subject */
-"NextcloudNotes Support Request" = "NextcloudNotes Support Request";
+"NextcloudNotes Support Request" = "คำขอรับการสนับสนุน NextcloudNotes";
 
 /* A button title */
-"Connect" = "Connect";
+"Connect" = "เชื่อมต่อ";
 
 /* Status information, connected */
-"Connected to Notes on the server" = "Connected to Notes on the server";
+"Connected to Notes on the server" = "เชื่อมต่อกับ Notes บนเซิร์ฟเวอร์แล้ว";
 
 /* An error message title */
-"Connection failure" = "Connection failure";
+"Connection failure" = "การเชื่อมต่อล้มเหลว";
 
 /* Alert view title */
-"Crash Detected" = "Crash detected";
+"Crash Detected" = "ตรวจพบการขัดข้อง";
 
 /* Action to delete a note */
-"Delete" = "Delete";
+"Delete" = "ลบ";
 
 /* A menu action */
-"Delete Note" = "ลบโน้ต";
+"Delete Note" = "ลบบันทึกย่อ";
 
 /* Prompt on alert for adding a category */
-"Enter a name for the new category" = "Enter a name for the new category";
+"Enter a name for the new category" = "ป้อนชื่อหมวดหมู่ใหม่";
 
 /* The title of an error message */
-"Error Adding Note" = "Error adding note";
+"Error Adding Note" = "เกิดข้อผิดพลาดในการเพิ่มบันทึกย่อ";
 
 /* The title of an error message */
-"Error Deleting Note" = "Error deleting note";
+"Error Deleting Note" = "เกิดข้อผิดพลาดในการลบบันทึกย่อ";
 
 /* The title of an error message */
-"Error Getting Note" = "Error getting note";
+"Error Getting Note" = "เกิดข้อผิดพลาดในการดึงบันทึกย่อ";
 
 /* The title of an error message */
-"Error Syncing Notes" = "Error syncing notes";
+"Error Syncing Notes" = "เกิดข้อผิดพลาดในการซิงค์บันทึกย่อ";
 
 /* The title of an error message */
-"Error Updating Note" = "Error updating note";
+"Error Updating Note" = "เกิดข้อผิดพลาดในการอัปเดตบันทึกย่อ";
 
 /* The title of an error message */
-"Error Updating Notes" = "Error updating notes";
+"Error Updating Notes" = "เกิดข้อผิดพลาดในการอัปเดตบันทึกย่อ";
 
 /* An error message */
-"Failed to connect to a server. Check your settings." = "Failed to connect to a server. Check your settings.";
+"Failed to connect to a server. Check your settings." = "เชื่อมต่อกับเซิร์ฟเวอร์ไม่สำเร็จ โปรดตรวจสอบการตั้งค่า";
 
 /* Item to show favorite notes */
-"Favorites" = "Favorites";
+"Favorites" = "รายการโปรด";
 
 /* A menu option for plain sharing in html format */
 "HTML" = "HTML";
 
 /* A status label indicating that the user is logged in */
-"Logged In" = "Logged in";
+"Logged In" = "เข้าสู่ระบบแล้ว";
 
 /* Header title, main */
-"MAIN" = "MAIN";
+"MAIN" = "หลัก";
 
 /* A menu option for sharing in markdown format */
 "Markdown" = "Markdown";
 
 /* The title of a new note */
-"New note" = "โน้ตใหม่";
+"New note" = "บันทึกย่อใหม่";
 
 /* No comment provided by engineer. */
-"No thanks" = "No thanks";
+"No thanks" = "ไม่ ขอบคุณ";
 
 /* Status information, not connected */
-"Not connected to Notes on a server" = "Not connected to Notes on a server";
+"Not connected to Notes on a server" = "ไม่ได้เชื่อมต่อกับ Notes บนเซิร์ฟเวอร์";
 
 /* A status label indicating that the user is not logged in */
-"Not Logged In" = "Not logged in";
+"Not Logged In" = "ยังไม่ได้เข้าสู่ระบบ";
 
 /* Message about not being logged in */
-"Not logged in" = "Not logged in";
+"Not logged in" = "ยังไม่ได้เข้าสู่ระบบ";
 
 /* Title of the hint shown when pull-to-refresh cannot sync */
-"Not Synchronized" = "Not Synchronized";
+"Not Synchronized" = "ยังไม่ได้ซิงค์";
 
 /* Title of alert to change title */
-"Note Title" = "Note title";
+"Note Title" = "ชื่อบันทึกย่อ";
 
 /* An error message */
-"Notes could not be found on your server. Make sure it is installed and enabled" = "Notes could not be found on your server. Make sure it is installed and enabled";
+"Notes could not be found on your server. Make sure it is installed and enabled" = "ไม่พบ Notes บนเซิร์ฟเวอร์ของคุณ โปรดตรวจสอบว่าได้ติดตั้งและเปิดใช้แล้ว";
 
 /* An error message title */
-"Notes not found" = "Notes not found";
+"Notes not found" = "ไม่พบ Notes";
 
 /* Shown when pull-to-refresh is used in offline mode */
-"Offline Mode is on. Turn it off in Settings to sync." = "Offline Mode is on. Turn it off in Settings to sync.";
+"Offline Mode is on. Turn it off in Settings to sync." = "เปิดโหมดออฟไลน์อยู่ ปิดในการตั้งค่าเพื่อซิงค์";
 
 /* Button, OK */
 "OK" = "ตกลง";
 
 /* Title for Open In activity */
-"Open in…" = "Open in…";
+"Open in…" = "เปิดใน…";
 
 /* A menu option for sharing in plain text format */
-"Plain Text" = "Plain text";
+"Plain Text" = "ข้อความธรรมดา";
 
 /* A message
    A message to check network connection */
-"Please check network connection and login." = "Please check network connection and login.";
+"Please check network connection and login." = "โปรดตรวจสอบการเชื่อมต่อเครือข่ายและการเข้าสู่ระบบ";
 
 /* Notes modified in the previous thirty days */
-"Previous 30 Days" = "Previous 30 Days";
+"Previous 30 Days" = "30 วันก่อนหน้า";
 
 /* Notes modified in the previous seven days */
-"Previous 7 Days" = "Previous 7 Days";
+"Previous 7 Days" = "7 วันก่อนหน้า";
 
 /* A button title */
-"Reconnect" = "Reconnect";
+"Reconnect" = "เชื่อมต่อใหม่";
 
 /* Action to change title of a note
    Caption of Rename button */
-"Rename" = "Rename";
+"Rename" = "เปลี่ยนชื่อ";
 
 /* Message of alert to change title */
-"Rename the note" = "Rename the note";
+"Rename the note" = "เปลี่ยนชื่อบันทึกย่อ";
 
 /* Action to change title of a note */
-"Rename…" = "Rename…";
+"Rename…" = "เปลี่ยนชื่อ…";
 
 /* A menu option for sharing in rich text format */
-"Rich Text" = "Rich text";
+"Rich Text" = "ข้อความที่จัดรูปแบบ";
 
 /* Alert title for selecting server brand */
-"Server" = "Server";
+"Server" = "เซิร์ฟเวอร์";
 
 /* An error message title */
-"Server not found" = "Server not found";
+"Server not found" = "ไม่พบเซิร์ฟเวอร์";
 
 /* A message title */
-"Server Reachable" = "Server reachable";
+"Server Reachable" = "เข้าถึงเซิร์ฟเวอร์ได้";
 
 /* Title of a menu with sharing options */
-"Share Note As" = "Share note as";
+"Share Note As" = "แชร์บันทึกย่อเป็น";
 
 /* A message */
-"The network connection is working properly." = "The network connection is working properly.";
+"The network connection is working properly." = "การเชื่อมต่อเครือข่ายทำงานได้ปกติ";
 
 /* An error message */
-"The note does not exist" = "The note does not exist";
+"The note does not exist" = "ไม่มีบันทึกย่อนี้";
 
 /* Shown when pull-to-refresh is used without a connection to the server */
-"The server is not reachable." = "The server is not reachable.";
+"The server is not reachable." = "ไม่สามารถเข้าถึงเซิร์ฟเวอร์ได้";
 
 /* An error message */
-"This note is read-only and cannot be deleted." = "This note is read-only and cannot be deleted.";
+"This note is read-only and cannot be deleted." = "บันทึกย่อนี้อ่านได้อย่างเดียวและลบไม่ได้";
 
 /* An error message */
-"This note is read-only. Your changes were not saved." = "This note is read-only. Your changes were not saved.";
+"This note is read-only. Your changes were not saved." = "บันทึกย่อนี้อ่านได้อย่างเดียว การเปลี่ยนแปลงของคุณไม่ได้รับการบันทึก";
 
 /* Notes modified today */
-"Today" = "Today";
+"Today" = "วันนี้";
 
 /* Alert message for selecting server brand */
-"Unable to automatically detect type of server.\nPlease select:" = "Unable to automatically detect type of server.\nPlease select:";
+"Unable to automatically detect type of server.\nPlease select:" = "ไม่สามารถตรวจหาประเภทของเซิร์ฟเวอร์โดยอัตโนมัติได้\nโปรดเลือก:";
 
 /* A message title
    The title of an error message */
-"Unable to Reach Server" = "Unable to reach server";
+"Unable to Reach Server" = "ไม่สามารถเข้าถึงเซิร์ฟเวอร์ได้";
 
 /* An error message title */
-"Unauthorized" = "Unauthorized";
+"Unauthorized" = "ไม่ได้รับอนุญาต";
 
 /* Text displayed for notes not assigned to a category */
-"Uncategorized" = "Uncategorized";
+"Uncategorized" = "ไม่มีหมวดหมู่";
 
 /* Message with Notes version, product name and version */
-"Using Notes %1$@ on %2$@ %3$@." = "Using Notes %1$@ on %2$@ %3$@.";
+"Using Notes %1$@ on %2$@ %3$@." = "กำลังใช้ Notes %1$@ บน %2$@ %3$@";
 
 /* No comment provided by engineer. */
-"Yes, please!" = "Yes, please!";
+"Yes, please!" = "ได้เลย";
 
 /* HUD subtitle when checking server capabilities */
-"Checking server capabilities" = "Checking server capabilities";
+"Checking server capabilities" = "กำลังตรวจสอบความสามารถของเซิร์ฟเวอร์";
 
 /* HUD subtitle when checking server settings */
-"Checking server settings" = "Checking server settings";
+"Checking server settings" = "กำลังตรวจสอบการตั้งค่าเซิร์ฟเวอร์";
 
 /* HUD subtitle when checking server status */
-"Checking server status" = "Checking server status";
+"Checking server status" = "กำลังตรวจสอบสถานะเซิร์ฟเวอร์";
 
 /* No comment provided by engineer. */
-"Connection error" = "การเชื่อมต่อผิดพลาด";
+"Connection error" = "ข้อผิดพลาดในการเชื่อมต่อ";
 
 /* No comment provided by engineer. */
-"Do you want to connect to the server anyway?" = "คุณต้องการเชื่อมต่อไปยังเซิร์ฟเวอร์ต่อไปหรือไม่?";
+"Do you want to connect to the server anyway?" = "คุณยังต้องการเชื่อมต่อกับเซิร์ฟเวอร์หรือไม่";
 
 /* An error message title */
-"Error" = "Error";
+"Error" = "ข้อผิดพลาด";
 
 /* No comment provided by engineer. */
 "No" = "ไม่";
 
 /* Title of alert to change notes folder */
-"Notes Folder" = "Notes folder";
+"Notes Folder" = "โฟลเดอร์บันทึกย่อ";
 
 /* A menu option for sharing in pdf format */
 "PDF" = "PDF";
 
 /* Caption of Save button */
-"Save" = "Save";
+"Save" = "บันทึก";
 
 /* No comment provided by engineer. */
-"The certificate for this server is invalid" = "The certificate for this server is invalid";
+"The certificate for this server is invalid" = "ใบรับรองของเซิร์ฟเวอร์นี้ไม่ถูกต้อง";
 
 /* No comment provided by engineer. */
-"View Certificate" = "View certificate";
+"View Certificate" = "ดูใบรับรอง";
 
 /* No comment provided by engineer. */
-"Yes" = "Yes";
+"Yes" = "ใช่";
 
 // NEXTCLOUD
 "Select the account to add"   = "เลือกบัญชีที่จะเพิ่ม";
 
-"Notes" = "Notes";
+"Notes" = "บันทึกย่อ";
 
-"Cancel" = "Cancel";
-"Scan QR Code" = "Scan QR Code";
-"Close" = "Close";
-"Server Address" = "Server Address";
-"The address of your Nextcloud web interface when you open it in your browser." = "The address of your Nextcloud web interface when you open it in your browser.";
-"The entered server address is invalid." = "The entered server address is invalid.";
-"Accounts from our other apps were found on this device. Would you like to add one of these?" = "Accounts from our other apps were found on this device. Would you like to add one of these?";
-"Shared Accounts" = "Shared Accounts";
+"Cancel" = "ยกเลิก";
+"Scan QR Code" = "สแกนคิวอาร์โค้ด";
+"Close" = "ปิด";
+"Server Address" = "ที่อยู่เซิร์ฟเวอร์";
+"The address of your Nextcloud web interface when you open it in your browser." = "ที่อยู่ของเว็บอินเทอร์เฟซ Nextcloud ของคุณเมื่อเปิดในเบราว์เซอร์";
+"The entered server address is invalid." = "ที่อยู่เซิร์ฟเวอร์ที่ป้อนไม่ถูกต้อง";
+"Accounts from our other apps were found on this device. Would you like to add one of these?" = "พบบัญชีจากแอปอื่นของเราบนอุปกรณ์นี้ คุณต้องการเพิ่มบัญชีใดบัญชีหนึ่งหรือไม่";
+"Shared Accounts" = "บัญชีที่ใช้ร่วมกัน";
 
 // SettingsView
-"Account" = "Account";
-"Log Out" = "Log Out";
-"Synchronization" = "การซิงโครไนซ์";
-"Synchronize on Start" = "Synchronize on Start";
-"Offline Mode" = "Offline Mode";
-"Server Settings" = "Server Settings";
-"Notes Path" = "Notes Path";
-"Internal Editor" = "Internal Editor";
-"File Extension" = "File Extension";
-"About This App" = "About This App";
-"Client Version" = "Client Version";
-"Server Version" = "Server Version";
-"Privacy and Legal Policy" = "นโยบายความเป็นส่วนตัวและกฎหมาย";
-"Show Source Code on GitHub" = "Show Source Code on GitHub";
-"Logout" = "Logout";
-"Are you sure you want to log out?" = "Are you sure you want to log out?";
-"Enter a name for the folder where notes should be saved on the server" = "Enter a name for the folder where notes should be saved on the server";
-"Settings" = "Settings";
+"Account" = "บัญชี";
+"Log Out" = "ออกจากระบบ";
+"Synchronization" = "การซิงค์";
+"Synchronize on Start" = "ซิงค์เมื่อเริ่มต้น";
+"Offline Mode" = "โหมดออฟไลน์";
+"Server Settings" = "การตั้งค่าเซิร์ฟเวอร์";
+"Notes Path" = "พาธของบันทึกย่อ";
+"Internal Editor" = "โปรแกรมแก้ไขภายใน";
+"File Extension" = "นามสกุลไฟล์";
+"About This App" = "เกี่ยวกับแอปนี้";
+"Client Version" = "เวอร์ชันไคลเอ็นต์";
+"Server Version" = "เวอร์ชันเซิร์ฟเวอร์";
+"Privacy and Legal Policy" = "นโยบายความเป็นส่วนตัวและข้อกฎหมาย";
+"Show Source Code on GitHub" = "แสดงซอร์สโค้ดบน GitHub";
+"Logout" = "ออกจากระบบ";
+"Are you sure you want to log out?" = "คุณแน่ใจหรือไม่ว่าต้องการออกจากระบบ";
+"Enter a name for the folder where notes should be saved on the server" = "ป้อนชื่อโฟลเดอร์บนเซิร์ฟเวอร์ที่จะใช้เก็บบันทึกย่อ";
+"Settings" = "การตั้งค่า";
 
 /* Onboarding title. The placeholder is the app name. */
-"Welcome to %@" = "Welcome to %@";
+"Welcome to %@" = "ยินดีต้อนรับสู่ %@";
 
 /* Onboarding feature title. */
-"Your Data, Your Control" = "Your Data, Your Control";
+"Your Data, Your Control" = "ข้อมูลของคุณ คุณควบคุมเอง";
 
 /* Onboarding feature description. */
-"Keep your data secure and under your control." = "Keep your data secure and under your control.";
+"Keep your data secure and under your control." = "เก็บข้อมูลของคุณให้ปลอดภัยและอยู่ภายใต้การควบคุมของคุณ";
 
 /* Onboarding feature title. */
-"Secure Collaboration" = "Secure Collaboration";
+"Secure Collaboration" = "การทำงานร่วมกันอย่างปลอดภัย";
 
 /* Onboarding feature description. */
-"Work together and exchange files securely." = "Work together and exchange files securely.";
+"Work together and exchange files securely." = "ทำงานร่วมกันและแลกเปลี่ยนไฟล์อย่างปลอดภัย";
 
 /* Onboarding feature title. */
-"Always in Sync" = "Always in Sync";
+"Always in Sync" = "ซิงค์อยู่เสมอ";
 
 /* Onboarding feature description. */
-"Your notes stay up to date across all your devices." = "Your notes stay up to date across all your devices.";
+"Your notes stay up to date across all your devices." = "บันทึกย่อของคุณเป็นปัจจุบันอยู่เสมอในทุกอุปกรณ์";
 
 /* Onboarding feature title. */
-"Works Offline" = "Works Offline";
+"Works Offline" = "ทำงานแบบออฟไลน์ได้";
 
 /* Onboarding feature description. */
-"Keep writing even without a connection." = "Keep writing even without a connection.";
+"Keep writing even without a connection." = "เขียนต่อได้แม้ไม่มีการเชื่อมต่อ";
 
 /* Accessibility label of the button with more note actions */
 "More" = "เพิ่มเติม";
 
 /* Action to preview a note */
-"Preview" = "Preview";
+"Preview" = "ตัวอย่าง";
 
 /* Action to share a note */
 "Share" = "แชร์";
 
 /* Direct editing failure followed by the underlying error */
-"Cannot open file for direct editing: %@" = "Cannot open file for direct editing: %@";
+"Cannot open file for direct editing: %@" = "ไม่สามารถเปิดไฟล์เพื่อแก้ไขโดยตรงได้: %@";
 
 /* Action offered when the collaborative editor fails to load */
-"Switch to Internal Editor" = "Switch to Internal Editor";
+"Switch to Internal Editor" = "สลับไปใช้โปรแกรมแก้ไขภายใน";

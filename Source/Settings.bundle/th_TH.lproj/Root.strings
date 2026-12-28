@@ -5,16 +5,16 @@
   Created by Peter Hedlund on 6/22/14.
   Copyright (c) 2014 Peter Hedlund. All rights reserved.
 */
-"About" = "เกี่ยวกับเรา";
+"About" = "เกี่ยวกับ";
 
-"Acknowledgements" = "การแสดงความขอบคุณ";
+"Acknowledgements" = "กิตติกรรมประกาศ";
 
-"Advanced Settings" = "Advanced settings";
+"Advanced Settings" = "การตั้งค่าขั้นสูง";
 
-"Caution: Turning the switch on will remove all notes locally. Unsynced changes will be lost. Use only if you are experiencing problems." = "Caution: Turning the switch on will remove all notes locally. Unsynced changes will be lost. Use only if you are experiencing problems.";
+"Caution: Turning the switch on will remove all notes locally. Unsynced changes will be lost. Use only if you are experiencing problems." = "ข้อควรระวัง: การเปิดสวิตช์นี้จะลบโน้ตทั้งหมดในเครื่อง การเปลี่ยนแปลงที่ยังไม่ได้ซิงค์จะสูญหาย ใช้เฉพาะเมื่อคุณพบปัญหาเท่านั้น";
 
-"Reset local notes database" = "Reset local notes database";
+"Reset local notes database" = "รีเซ็ตฐานข้อมูลโน้ตในเครื่อง";
 
-"Third-party licenses" = "Third-party licenses";
+"Third-party licenses" = "สัญญาอนุญาตของบุคคลที่สาม";
 
-"Version" = "Version";
+"Version" = "เวอร์ชัน";
