@@ -8,7 +8,7 @@
 "A server installation could not be found. Check the server address." = "Det gick inte att hitta en serverinstallation. Kontrollera serveradressen.";
 
 /* Acknowledgements */
-"Acknowledgements" = "Tack";
+"Acknowledgements" = "Tack till medverkande";
 
 /* Title of alert for adding a category */
 "Add Category" = "Lägg till kategori";
@@ -207,7 +207,7 @@
 "Unauthorized" = "Obehörig";
 
 /* Text displayed for notes not assigned to a category */
-"Uncategorized" = "Okategoriserad";
+"Uncategorized" = "Okategoriserade";
 
 /* Message with Notes version, product name and version */
 "Using Notes %1$@ on %2$@ %3$@." = "Använder Anteckningar %1$@ på %2$@ %3$@.";
@@ -265,7 +265,7 @@
 "Server Address" = "Serveradress";
 "The address of your Nextcloud web interface when you open it in your browser." = "Adressen till Nextclouds webbgränssnitt när du öppnar det i webbläsaren.";
 "The entered server address is invalid." = "Serveradressen du angav är ogiltig.";
-"Accounts from our other apps were found on this device. Would you like to add one of these?" = "Konton från våra andra appar har hittats på den här enheten. Vill du lägga till dem?";
+"Accounts from our other apps were found on this device. Would you like to add one of these?" = "Konton från våra andra appar har hittats på den här enheten. Vill du lägga till något av dem?";
 "Shared Accounts" = "Delade konton";
 
 // SettingsView
@@ -304,7 +304,7 @@
 "Work together and exchange files securely." = "Arbeta tillsammans och dela filer på ett säkert sätt.";
 
 /* Onboarding feature title. */
-"Always in Sync" = "Alltid synkroniserade";
+"Always in Sync" = "Alltid synkroniserat";
 
 /* Onboarding feature description. */
 "Your notes stay up to date across all your devices." = "Dina anteckningar är alltid uppdaterade på alla dina enheter.";
