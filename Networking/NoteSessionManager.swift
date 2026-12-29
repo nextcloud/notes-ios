@@ -786,9 +786,10 @@ final class NoteSessionManager {
             view.configureTheme(.error, iconStyle: .default)
             view.configureDropShadow()
             view.button?.isHidden = true
+            let iconImage = UIImage(systemName: "exclamationmark.circle.fill") ?? Icon.error.image
             view.configureContent(title: message.title,
                                   body: message.body,
-                                  iconImage: Icon.error.image
+                                  iconImage: iconImage.withRenderingMode(.alwaysTemplate)
             )
             return view
         })
