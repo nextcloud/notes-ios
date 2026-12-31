@@ -54,7 +54,7 @@
 "Connection failure" = "Anslutningsfel";
 
 /* Alert view title */
-"Crash Detected" = "En krasch har identifierats";
+"Crash Detected" = "Krasch upptäckt";
 
 /* Action to delete a note */
 "Delete" = "Ta bort";
@@ -108,7 +108,7 @@
 "No thanks" = "Nej tack";
 
 /* Status information, not connected */
-"Not connected to Notes on a server" = "Inte ansluten till Anteckningar på en server";
+"Not connected to Notes on a server" = "Inte ansluten till Notes på någon server";
 
 /* A status label indicating that the user is not logged in */
 "Not Logged In" = "Inte inloggad";
@@ -123,7 +123,7 @@
 "Note Title" = "Anteckningens titel";
 
 /* An error message */
-"Notes could not be found on your server. Make sure it is installed and enabled" = "Det gick inte att hitta Anteckningar på servern. Kontrollera att appen är installerad och aktiverad.";
+"Notes could not be found on your server. Make sure it is installed and enabled" = "Det gick inte att hitta appen Anteckningar på servern. Kontrollera att den är installerad och aktiverad.";
 
 /* An error message title */
 "Notes not found" = "Anteckningar hittades inte";
@@ -135,7 +135,7 @@
 "OK" = "OK";
 
 /* Title for Open In activity */
-"Open in…" = "Öppna i…";
+"Open in…" = "Öppna i …";
 
 /* A menu option for sharing in plain text format */
 "Plain Text" = "Oformaterad text";
@@ -145,10 +145,10 @@
 "Please check network connection and login." = "Kontrollera nätverksanslutningen och inloggningen.";
 
 /* Notes modified in the previous thirty days */
-"Previous 30 Days" = "Föregående 30 dagar";
+"Previous 30 Days" = "De senaste 30 dagarna";
 
 /* Notes modified in the previous seven days */
-"Previous 7 Days" = "Föregående 7 dagar";
+"Previous 7 Days" = "De senaste 7 dagarna";
 
 /* A button title */
 "Reconnect" = "Återanslut";
@@ -285,7 +285,7 @@
 "Show Source Code on GitHub" = "Visa källkod på GitHub";
 "Logout" = "Logga ut";
 "Are you sure you want to log out?" = "Är du säker på att du vill logga ut?";
-"Enter a name for the folder where notes should be saved on the server" = "Ange ett namn för mappen där anteckningarna ska sparas på servern";
+"Enter a name for the folder where notes should be saved on the server" = "Ange ett namn på mappen där anteckningarna ska sparas på servern";
 "Settings" = "Inställningar";
 
 /* Onboarding title. The placeholder is the app name. */
@@ -325,7 +325,7 @@
 "Share" = "Dela";
 
 /* Direct editing failure followed by the underlying error */
-"Cannot open file for direct editing: %@" = "Kan inte öppna filen för direktredigering: %@";
+"Cannot open file for direct editing: %@" = "Det går inte att öppna filen för direktredigering: %@";
 
 /* Action offered when the collaborative editor fails to load */
 "Switch to Internal Editor" = "Växla till den interna redigeraren";
