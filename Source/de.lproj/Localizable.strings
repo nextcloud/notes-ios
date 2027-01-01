@@ -161,7 +161,7 @@
 "Rename the note" = "Notiz umbenennen";
 
 /* Action to change title of a note */
-"Rename…" = "Umbenennen…";
+"Rename…" = "Umbenennen …";
 
 /* A menu option for sharing in rich text format */
 "Rich Text" = "Rich-Text";
