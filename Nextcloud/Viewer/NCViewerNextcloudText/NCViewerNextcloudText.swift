@@ -30,10 +30,6 @@ class NCViewerNextcloudText: UIViewController, WKNavigationDelegate, WKScriptMes
 
     // MARK: - View Life Cycle
 
-    required init?(coder: NSCoder) {
-        super.init(coder: coder)
-    }
-
     override func viewDidLoad() {
         super.viewDidLoad()
         view.addGestureRecognizer(backSwipeGestureRecognizer)

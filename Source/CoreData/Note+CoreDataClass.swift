@@ -94,21 +94,12 @@ public class Note: NSManagedObject {
         return nil
     }
 
-    ///
-    /// Ids of the notes known to the server, optionally only those without unpushed local changes.
-    ///
-    static func syncedIds(excludingPendingChanges: Bool = false) -> Set<Int64> {
+    static func syncedNotes() -> [Note] {
         let request: NSFetchRequest<Note> = self.fetchRequest()
-        var predicates = [NSPredicate(format: "id > 0")]
-
-        if excludingPendingChanges {
-            predicates.append(NSPredicate(format: "addNeeded == NO AND updateNeeded == NO AND deleteNeeded == NO"))
-        }
-
-        request.predicate = NSCompoundPredicate(andPredicateWithSubpredicates: predicates)
+        request.predicate = NSPredicate(format: "id > 0")
 
         do {
-            return Set(try NotesData.mainThreadContext.fetch(request).map(\.id))
+            return try NotesData.mainThreadContext.fetch(request)
         } catch let error as NSError {
             print("Could not fetch \(error), \(error.userInfo)")
         }

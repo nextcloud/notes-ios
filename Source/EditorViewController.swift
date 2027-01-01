@@ -213,7 +213,7 @@ class EditorViewController: UIViewController {
         super.viewWillTransition(to: size, with: coordinator)
         if traitCollection.horizontalSizeClass == .regular,
            traitCollection.userInterfaceIdiom == .pad {
-            if splitViewController?.displayMode == .allVisible {
+            if splitViewController?.displayMode == .oneBesideSecondary {
                 noteView.updateInsets(size: 50)
             } else {
                 if (UIScreen.main.bounds.size.width > UIScreen.main.bounds.size.height) {

@@ -25,6 +25,7 @@ protocol Storing: Observable {
     ///
     /// Synchronize set up accounts and their associated information as well as notes.
     ///
+    @MainActor
     func synchronize()
 
     // MARK: Account Management
@@ -42,11 +43,13 @@ protocol Storing: Observable {
     ///     - name: The user name.
     ///     - password: The app password.
     ///
+    @MainActor
     func addAccount(host: URL, name: String, password: String)
 
     ///
     /// Log out the currently active account.
     ///
+    @MainActor
     func removeAccount()
 
     // MARK: Shared Accounts

@@ -17,11 +17,11 @@ enum NotesPresenter {
     ///
     @discardableResult
     static func openEditor(for note: Note, isNewNote: Bool) -> Bool {
-        guard isDirectEditingAvailable, !note.addNeeded || NoteSessionManager.isOnline else {
-            return openInBuiltInEditor(note: note, isNewNote: isNewNote)
+        if isDirectEditingAvailable, openInDirectEditing(note: note, isNewNote: isNewNote) {
+            return true
         }
 
-        return openInDirectEditing(note: note, isNewNote: isNewNote)
+        return openInBuiltInEditor(note: note, isNewNote: isNewNote)
     }
 
     @discardableResult
@@ -75,22 +75,18 @@ enum NotesPresenter {
     /// Whether notes should open in the server's collaborative text editor instead of the built-in one.
     ///
     private static var isDirectEditingAvailable: Bool {
-        guard KeychainHelper.internalEditor == false,
-              KeychainHelper.directEditingSupportsFileId else {
-            return false
-        }
-
-        let reachability = AppDelegate.shared.networkReachability
-        return reachability == .reachableCellular || reachability == .reachableEthernetOrWiFi
+        !KeychainHelper.internalEditor
+            && KeychainHelper.directEditingSupportsFileId
+            && NoteSessionManager.isOnline
     }
 
     private static func openInDirectEditing(note: Note, isNewNote: Bool) -> Bool {
         guard let account = KeychainHelper.account,
-              let presenter = UIApplication.topViewController(),
-              let viewer = UIStoryboard(name: "NCViewerNextcloudText", bundle: nil).instantiateInitialViewController() as? NCViewerNextcloudText else {
+              let presenter = UIApplication.topViewController() else {
             return false
         }
 
+        let viewer = NCViewerNextcloudText(nibName: nil, bundle: nil)
         viewer.fileName = note.title
 
         viewer.loadLink = {
@@ -111,19 +107,27 @@ enum NotesPresenter {
 
     @MainActor
     private static func directEditingURL(for note: Note, account: String) async throws -> URL {
+        let manager = NoteSessionManager.shared
+        let accountSession = manager.accountSession
         if note.addNeeded {
-            await NoteSessionManager.shared.add(note: note)
+            await manager.add(note: note)
+        }
 
-            guard note.managedObjectContext != nil, !note.addNeeded else {
-                throw NKError(errorCode: NSURLErrorCannotCreateFile, errorDescription: NSLocalizedString("Error Adding Note", comment: "The title of an error message"))
-            }
+        guard accountSession == manager.accountSession, note.managedObjectContext != nil, !note.isDeleted else {
+            throw URLError(.cancelled)
+        }
+        guard !note.addNeeded else {
+            throw NKError(errorCode: NSURLErrorCannotCreateFile, errorDescription: NSLocalizedString("Error Adding Note", comment: "The title of an error message"))
         }
 
         let result = await NextcloudKit.shared.openFileForDirectEditingAsync(fileNamePath: KeychainHelper.notesPath, fileId: String(note.id), editorId: "text", account: account)
 
+        guard accountSession == manager.accountSession else { throw URLError(.cancelled) }
         guard result.error == .success else { throw result.error }
 
-        guard let link = result.url, let url = URL(string: link) else { throw NKError.invalidResponseError }
+        guard let link = result.url, let url = URL(string: link), url.host != nil else {
+            throw NKError.invalidResponseError
+        }
 
         return url
     }

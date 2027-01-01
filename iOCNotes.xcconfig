@@ -5,3 +5,6 @@ ENABLE_USER_SCRIPT_SANDBOXING = NO
 INFOPLIST_KEY_NSHumanReadableCopyright = Copyright © 2025 Nextcloud GmbH. All rights reserved.
 IPHONEOS_DEPLOYMENT_TARGET = 17.0
 PRODUCT_BUNDLE_IDENTIFIER = com.peterandlinda.iOCNotes
+
+// The app and its tests do not provide App Intents or Shortcuts metadata.
+LM_SKIP_METADATA_EXTRACTION = YES
